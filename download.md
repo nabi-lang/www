@@ -37,6 +37,20 @@ powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
 
 `nabi toolchain update` reads `NABI_DIST` too, so set it in your shell profile (Windows: as a user environment variable) to keep updating through the mirror. Downloads from the mirror are checked against the release's `SHA256SUMS` like any other, and against its signature when `minisign` is installed. An archive below is at the same path on the mirror: replace `https://github.com/nabi-lang/nabi/releases` with `https://dist.nabi-lang.org`.
 
+`nabi add` and `nabi update` read the package index, a git repository on GitHub. `dist.nabi-lang.org/packages-index` mirrors it, updated with every change; after installing, point `nabi` at it with `~/.nabi/sources.nabion` (under `$NABI_HOME` if you set that):
+
+```sh
+mkdir -p ~/.nabi && echo 'Sources { replace: { "https://github.com/nabi-lang/packages-index": "https://dist.nabi-lang.org/packages-index" } }' > ~/.nabi/sources.nabion
+```
+
+In PowerShell:
+
+```powershell
+Set-Content "$HOME\.nabi\sources.nabion" 'Sources { replace: { "https://github.com/nabi-lang/packages-index": "https://dist.nabi-lang.org/packages-index" } }'
+```
+
+Package archives come from `packages.nabi-lang.org`, not GitHub. `nabi.lock` names the same index with or without the mirror; delete `sources.nabion` to read the index from GitHub again.
+
 ## Archives
 
 <div class="dl">
