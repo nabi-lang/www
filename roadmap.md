@@ -39,7 +39,6 @@
 ## Shipped
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.1.10</span><time datetime="2026-11-29">2026-11-29</time><p>Checking code with recursive types, such as trees and interpreters, is many times faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.10">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.9</span><time datetime="2026-11-28">2026-11-28</time><p>Ten example programs in <code>examples/</code>, <code>filter_map</code> and <code>is_terminal</code> in std, typed derive attribute values, and fixes found while writing them. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.9">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.8</span><time datetime="2026-11-28">2026-11-28</time><p>The <code>units</code> package 0.1.2 bundled, which converts with <code>-></code> (<code>5km -> mi</code>). <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.8">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.7</span><time datetime="2026-11-28">2026-11-28</time><p>Operators can bind <code>-></code>, so unit conversions read <code>5km -> mi</code> with no Unicode arrow to type. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.7">Release notes</a></p></div>
