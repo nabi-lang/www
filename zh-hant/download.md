@@ -7,7 +7,7 @@
 macOS、Linux 與 FreeBSD：
 
 ```sh
-curl -fsSL https://nabi.sh | sh
+curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | sh
 ```
 
 Windows 11（x64 或 arm64），在 PowerShell 中執行：
@@ -18,14 +18,14 @@ powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
 
 指令碼會為你的電腦挑選壓縮檔（在 Windows 上依電腦的架構挑選，因此即使在模擬執行的 x64 PowerShell 中也會選 arm64），檢查其 SHA-256，再解壓縮到 `~/.nabi`（Windows：`%USERPROFILE%\.nabi`）。`install.sh --version <v>` 與 `install.ps1 -Version <v>` 依確切的版本號（`{release}`）挑選版本；未指定時安裝最新版本。
 
-工具鏈內含官方套件，因此使用官方套件的程式碼不需網路即可建置。若不想安裝官方套件，可以執行 `curl -fsSL https://nabi.sh | sh -s -- --no-packages`，或在執行任一指令碼前設定 `NABI_NO_PACKAGES=1`（從檔案執行時用 `install.ps1 -NoPackages`）。這會在安裝完成後執行 `nabi component remove packages`。
+工具鏈內含官方套件，因此使用官方套件的程式碼不需網路即可建置。若不想安裝官方套件，可以執行 `curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | sh -s -- --no-packages`，或在執行任一指令碼前設定 `NABI_NO_PACKAGES=1`（從檔案執行時用 `install.ps1 -NoPackages`）。這會在安裝完成後執行 `nabi component remove packages`。
 
 ## 如果 GitHub 連線緩慢或受阻
 
 版本預設從 GitHub 下載。`dist.nabi-lang.org` 以相同的目錄結構鏡像了每一個版本；設定 `NABI_DIST` 即可改從鏡像下載：
 
 ```sh
-curl -fsSL https://nabi.sh | NABI_DIST=https://dist.nabi-lang.org sh
+curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | NABI_DIST=https://dist.nabi-lang.org sh
 ```
 
 在 PowerShell 中：
