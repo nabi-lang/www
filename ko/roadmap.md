@@ -39,6 +39,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.10</span><time datetime="2026-11-29">2026-11-29</time><p>트리나 인터프리터처럼 재귀 타입을 쓰는 코드의 검사가 몇 배 빨라짐. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.10">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.9</span><time datetime="2026-11-28">2026-11-28</time><p><code>examples/</code>의 예제 프로그램 열 개, std의 <code>filter_map</code>과 <code>is_terminal</code>, derive 속성 값 읽기, 그리고 예제를 쓰며 찾은 문제의 수정. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.9">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.8</span><time datetime="2026-11-28">2026-11-28</time><p><code>-></code>로 변환하는 <code>units</code> 패키지 0.1.2를 함께 담습니다(<code>5km -> mi</code>). <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.8">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.7</span><time datetime="2026-11-28">2026-11-28</time><p>연산자로 <code>-></code>를 묶을 수 있어, 단위 변환을 유니코드 화살표 없이 <code>5km -> mi</code>로 씁니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.7">릴리스 노트</a></p></div>
