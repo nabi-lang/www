@@ -7,7 +7,7 @@
 macOS, Linux and FreeBSD:
 
 ```sh
-curl -fsSL https://nabi.sh | sh
+curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | sh
 ```
 
 Windows 11 (x64 or arm64), in PowerShell:
@@ -18,14 +18,14 @@ powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
 
 The script picks the archive for your machine (on Windows, by the machine's architecture, so arm64 even from an emulated x64 PowerShell), checks its SHA-256 and unpacks it into `~/.nabi` (Windows: `%USERPROFILE%\.nabi`). `install.sh --version <v>` and `install.ps1 -Version <v>` pick a release by its exact version (`{release}`); without them you get the newest release.
 
-The toolchain comes with the official packages, so code that uses them builds without a network. To leave them out: `curl -fsSL https://nabi.sh | sh -s -- --no-packages`, or set `NABI_NO_PACKAGES=1` before either script (`install.ps1 -NoPackages` when run from a file). This runs `nabi component remove packages` after the install.
+The toolchain comes with the official packages, so code that uses them builds without a network. To leave them out: `curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | sh -s -- --no-packages`, or set `NABI_NO_PACKAGES=1` before either script (`install.ps1 -NoPackages` when run from a file). This runs `nabi component remove packages` after the install.
 
 ## If GitHub is slow or blocked
 
 Releases are downloaded from GitHub. `dist.nabi-lang.org` mirrors every release in the same layout; set `NABI_DIST` to download from it instead:
 
 ```sh
-curl -fsSL https://nabi.sh | NABI_DIST=https://dist.nabi-lang.org sh
+curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | NABI_DIST=https://dist.nabi-lang.org sh
 ```
 
 In PowerShell:
