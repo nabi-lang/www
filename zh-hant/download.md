@@ -4,7 +4,24 @@
 
 ## 安裝指令碼
 
-macOS、Linux 與 FreeBSD：
+在中國大陸，GitHub 經常緩慢或無法連線，建議從鏡像 `dist.nabi-lang.org` 安裝，並讓 `nabi` 從鏡像讀取套件索引。macOS、Linux 與 FreeBSD：
+
+```sh
+curl -fsSL https://nabi.sh | NABI_DIST=https://dist.nabi-lang.org sh
+mkdir -p ~/.nabi && echo 'Sources { replace: { "https://github.com/nabi-lang/packages-index": "https://dist.nabi-lang.org/packages-index" } }' > ~/.nabi/sources.nabion
+```
+
+Windows 11（x64 或 arm64），在 PowerShell 中執行：
+
+```powershell
+$env:NABI_DIST = "https://dist.nabi-lang.org"
+powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
+Set-Content "$HOME\.nabi\sources.nabion" 'Sources { replace: { "https://github.com/nabi-lang/packages-index": "https://dist.nabi-lang.org/packages-index" } }'
+```
+
+第一部分從鏡像下載工具鏈，最後一行寫入 `~/.nabi/sources.nabion`，把套件索引換成鏡像（見下文[如果 GitHub 連線緩慢或受阻](#如果-github-連線緩慢或受阻)）。
+
+在其他地區，直接從 GitHub 安裝。macOS、Linux 與 FreeBSD：
 
 ```sh
 curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | sh
@@ -36,6 +53,20 @@ powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
 ```
 
 `nabi toolchain update` 也會讀取 `NABI_DIST`，因此若要一直透過鏡像更新，請把它寫進 shell 設定檔（Windows：設為使用者環境變數）。從鏡像下載的檔案同樣會以該版本的 `SHA256SUMS` 檢查；安裝了 `minisign` 時也會檢查其簽章。下方的壓縮檔在鏡像上的路徑相同：把 `https://github.com/nabi-lang/nabi/releases` 換成 `https://dist.nabi-lang.org` 即可。
+
+`nabi add` 與 `nabi update` 會讀取套件索引，它是 GitHub 上的一個 git 儲存庫。`dist.nabi-lang.org/packages-index` 鏡像了這個索引，每次變更都會同步；安裝後把它寫進 `~/.nabi/sources.nabion`（若設定了 `$NABI_HOME`，則寫在其下），`nabi` 就會從鏡像讀取索引：
+
+```sh
+mkdir -p ~/.nabi && echo 'Sources { replace: { "https://github.com/nabi-lang/packages-index": "https://dist.nabi-lang.org/packages-index" } }' > ~/.nabi/sources.nabion
+```
+
+在 PowerShell 中：
+
+```powershell
+Set-Content "$HOME\.nabi\sources.nabion" 'Sources { replace: { "https://github.com/nabi-lang/packages-index": "https://dist.nabi-lang.org/packages-index" } }'
+```
+
+套件的壓縮檔從 `packages.nabi-lang.org` 下載，而不是 GitHub。不論是否使用鏡像，`nabi.lock` 記錄的都是同一個索引；刪除 `sources.nabion` 即可重新從 GitHub 讀取索引。
 
 ## 壓縮檔
 

@@ -37,6 +37,20 @@ powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
 
 `nabi toolchain update`도 `NABI_DIST`를 읽으므로, 계속 미러로 업데이트하려면 셸 프로필에(Windows에서는 사용자 환경 변수로) 설정해 두세요. 미러에서 받은 파일도 다른 다운로드와 똑같이 릴리스의 `SHA256SUMS`로 확인하고, `minisign`이 설치되어 있으면 그 서명도 확인합니다. 아래의 압축 파일도 미러의 같은 경로에 있습니다. `https://github.com/nabi-lang/nabi/releases`를 `https://dist.nabi-lang.org`로 바꾸면 됩니다.
 
+`nabi add`와 `nabi update`는 GitHub에 있는 git 저장소인 패키지 index를 읽습니다. `dist.nabi-lang.org/packages-index`는 이 index를 바뀔 때마다 미러링하므로, 설치한 뒤 `~/.nabi/sources.nabion`(`$NABI_HOME`을 설정했다면 그 아래)에 적어 두면 `nabi`가 그곳을 읽습니다.
+
+```sh
+mkdir -p ~/.nabi && echo 'Sources { replace: { "https://github.com/nabi-lang/packages-index": "https://dist.nabi-lang.org/packages-index" } }' > ~/.nabi/sources.nabion
+```
+
+PowerShell에서:
+
+```powershell
+Set-Content "$HOME\.nabi\sources.nabion" 'Sources { replace: { "https://github.com/nabi-lang/packages-index": "https://dist.nabi-lang.org/packages-index" } }'
+```
+
+패키지 압축 파일은 GitHub가 아니라 `packages.nabi-lang.org`에서 받습니다. 미러를 쓰든 안 쓰든 `nabi.lock`에는 같은 index가 적힙니다. 다시 GitHub에서 index를 읽으려면 `sources.nabion`을 지우세요.
+
 ## 압축 파일
 
 <div class="dl">
