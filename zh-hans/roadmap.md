@@ -39,6 +39,7 @@
 ## 已发布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.11</span><time datetime="2026-11-30">2026-11-30</time><p>状态输出改为标志的粉色，安装脚本支持 csh 与 tcsh，所有下载使用 HTTPS 与 TLS 1.2，并提供包索引镜像。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.11">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.10</span><time datetime="2026-11-29">2026-11-29</time><p>使用递归类型（如树和解释器）的代码检查快了好几倍。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.10">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.9</span><time datetime="2026-11-28">2026-11-28</time><p><code>examples/</code> 中的十个示例程序、std 的 <code>filter_map</code> 与 <code>is_terminal</code>、读取 derive 属性值，以及编写示例时发现的问题的修复。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.9">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.8</span><time datetime="2026-11-28">2026-11-28</time><p>附带用 <code>-></code> 换算的 <code>units</code> 包 0.1.2（<code>5km -> mi</code>）。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.8">发布说明</a></p></div>
