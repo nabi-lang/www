@@ -15,7 +15,7 @@ Windows 11（x64 或 arm64），在 PowerShell 中執行：
 
 ```powershell
 $env:NABI_DIST = "https://dist.nabi-lang.org"
-powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "[Net.ServicePointManager]::SecurityProtocol = 'Tls12'; irm https://nabi.sh/install.ps1 | iex"
 Set-Content "$HOME\.nabi\sources.nabion" 'Sources { replace: { "https://github.com/nabi-lang/packages-index": "https://dist.nabi-lang.org/packages-index" } }'
 ```
 
@@ -30,7 +30,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | sh
 Windows 11（x64 或 arm64），在 PowerShell 中執行：
 
 ```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "[Net.ServicePointManager]::SecurityProtocol = 'Tls12'; irm https://nabi.sh/install.ps1 | iex"
 ```
 
 指令碼會為你的電腦挑選壓縮檔（在 Windows 上依電腦的架構挑選，因此即使在模擬執行的 x64 PowerShell 中也會選 arm64），檢查其 SHA-256，再解壓縮到 `~/.nabi`（Windows：`%USERPROFILE%\.nabi`）。`install.sh --version <v>` 與 `install.ps1 -Version <v>` 依確切的版本號（`{release}`）挑選版本；未指定時安裝最新版本。
@@ -49,7 +49,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | NABI_DIST=https://dist.na
 
 ```powershell
 $env:NABI_DIST = "https://dist.nabi-lang.org"
-powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "[Net.ServicePointManager]::SecurityProtocol = 'Tls12'; irm https://nabi.sh/install.ps1 | iex"
 ```
 
 `nabi toolchain update` 也會讀取 `NABI_DIST`，因此若要一直透過鏡像更新，請把它寫進 shell 設定檔（Windows：設為使用者環境變數）。從鏡像下載的檔案同樣會以該版本的 `SHA256SUMS` 檢查；安裝了 `minisign` 時也會檢查其簽章。下方的壓縮檔在鏡像上的路徑相同：把 `https://github.com/nabi-lang/nabi/releases` 換成 `https://dist.nabi-lang.org` 即可。

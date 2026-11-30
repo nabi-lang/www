@@ -13,7 +13,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | sh
 Windows 11(x64 또는 arm64), PowerShell에서:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "[Net.ServicePointManager]::SecurityProtocol = 'Tls12'; irm https://nabi.sh/install.ps1 | iex"
 ```
 
 스크립트는 컴퓨터에 맞는 압축 파일을 골라(Windows에서는 컴퓨터의 아키텍처를 보므로, 에뮬레이션되는 x64 PowerShell에서도 arm64를 고릅니다) SHA-256을 확인한 다음 `~/.nabi`(Windows: `%USERPROFILE%\.nabi`)에 풉니다. `install.sh --version <v>`와 `install.ps1 -Version <v>`는 정확한 버전(`{release}`)으로 릴리스를 고릅니다. 지정하지 않으면 가장 새 릴리스를 받습니다.
@@ -32,7 +32,7 @@ PowerShell에서:
 
 ```powershell
 $env:NABI_DIST = "https://dist.nabi-lang.org"
-powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "[Net.ServicePointManager]::SecurityProtocol = 'Tls12'; irm https://nabi.sh/install.ps1 | iex"
 ```
 
 `nabi toolchain update`도 `NABI_DIST`를 읽으므로, 계속 미러로 업데이트하려면 셸 프로필에(Windows에서는 사용자 환경 변수로) 설정해 두세요. 미러에서 받은 파일도 다른 다운로드와 똑같이 릴리스의 `SHA256SUMS`로 확인하고, `minisign`이 설치되어 있으면 그 서명도 확인합니다. 아래의 압축 파일도 미러의 같은 경로에 있습니다. `https://github.com/nabi-lang/nabi/releases`를 `https://dist.nabi-lang.org`로 바꾸면 됩니다.
