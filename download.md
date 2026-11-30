@@ -13,7 +13,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://nabi.sh | sh
 Windows 11 (x64 or arm64), in PowerShell:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "[Net.ServicePointManager]::SecurityProtocol = 'Tls12'; irm https://nabi.sh/install.ps1 | iex"
 ```
 
 The script picks the archive for your machine (on Windows, by the machine's architecture, so arm64 even from an emulated x64 PowerShell), checks its SHA-256 and unpacks it into `~/.nabi` (Windows: `%USERPROFILE%\.nabi`). `install.sh --version <v>` and `install.ps1 -Version <v>` pick a release by its exact version (`{release}`); without them you get the newest release.
@@ -32,7 +32,7 @@ In PowerShell:
 
 ```powershell
 $env:NABI_DIST = "https://dist.nabi-lang.org"
-powershell -ExecutionPolicy Bypass -c "irm https://nabi.sh/install.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "[Net.ServicePointManager]::SecurityProtocol = 'Tls12'; irm https://nabi.sh/install.ps1 | iex"
 ```
 
 `nabi toolchain update` reads `NABI_DIST` too, so set it in your shell profile (Windows: as a user environment variable) to keep updating through the mirror. Downloads from the mirror are checked against the release's `SHA256SUMS` like any other, and against its signature when `minisign` is installed. An archive below is at the same path on the mirror: replace `https://github.com/nabi-lang/nabi/releases` with `https://dist.nabi-lang.org`.
