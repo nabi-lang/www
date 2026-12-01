@@ -39,6 +39,7 @@
 ## Shipped
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>The REPL and the Jupyter kernel start with the official packages, link packages with dependencies, and save scripts <code>nabi run</code> can run. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.11</span><time datetime="2026-11-30">2026-11-30</time><p>Status output in the logo's pink, csh and tcsh in the installer, HTTPS with TLS 1.2 for every download, and a package index mirror. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.11">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.10</span><time datetime="2026-11-29">2026-11-29</time><p>Checking code with recursive types, such as trees and interpreters, is many times faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.10">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.9</span><time datetime="2026-11-28">2026-11-28</time><p>Ten example programs in <code>examples/</code>, <code>filter_map</code> and <code>is_terminal</code> in std, typed derive attribute values, and fixes found while writing them. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.9">Release notes</a></p></div>

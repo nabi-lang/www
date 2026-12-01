@@ -39,6 +39,7 @@
 ## 已發布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>REPL 與 Jupyter 核心啟動時內建官方套件，能連結有相依套件的套件，並能儲存可用 <code>nabi run</code> 執行的指令碼。<a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.11</span><time datetime="2026-11-30">2026-11-30</time><p>狀態輸出改為標誌的粉紅色，安裝指令碼支援 csh 與 tcsh，所有下載使用 HTTPS 與 TLS 1.2，並提供套件索引鏡像。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.11">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.10</span><time datetime="2026-11-29">2026-11-29</time><p>使用遞迴型別（如樹和直譯器）的程式碼檢查快了好幾倍。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.10">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.9</span><time datetime="2026-11-28">2026-11-28</time><p><code>examples/</code> 中的十個範例程式、std 的 <code>filter_map</code> 與 <code>is_terminal</code>、讀取 derive 屬性值，以及撰寫範例時發現的問題的修正。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.9">發行說明</a></p></div>
