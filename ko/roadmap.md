@@ -39,6 +39,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>REPL과 Jupyter 커널이 공식 패키지 전부와 함께 시작, 세션에 있는 패키지만 자동 완성, 의존성 있는 패키지 링크, <code>nabi run</code>으로 실행되는 스크립트 저장. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.11</span><time datetime="2026-11-30">2026-11-30</time><p>상태 출력이 로고의 분홍색으로, 설치 스크립트의 csh·tcsh 지원, 모든 다운로드에 HTTPS와 TLS 1.2, 패키지 인덱스 미러. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.11">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.10</span><time datetime="2026-11-29">2026-11-29</time><p>트리나 인터프리터처럼 재귀 타입을 쓰는 코드의 검사가 몇 배 빨라짐. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.10">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.9</span><time datetime="2026-11-28">2026-11-28</time><p><code>examples/</code>의 예제 프로그램 열 개, std의 <code>filter_map</code>과 <code>is_terminal</code>, derive 속성 값 읽기, 그리고 예제를 쓰며 찾은 문제의 수정. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.9">릴리스 노트</a></p></div>
