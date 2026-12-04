@@ -39,6 +39,7 @@
 ## 已發布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.13</span><time datetime="2026-12-04">2026-12-04</time><p>REPL 依公開型別保存值並說明儲存格當掉原因；錯誤只陳述 Nabi 自己的規則，其他語言的寫法是一般錯誤。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.13">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>REPL 與 Jupyter 核心啟動時帶有全部官方套件，只補全工作階段中的套件，可連結有相依的套件，並儲存 <code>nabi run</code> 能執行的指令碼。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.11</span><time datetime="2026-11-30">2026-11-30</time><p>狀態輸出改為標誌的粉紅色，安裝指令碼支援 csh 與 tcsh，所有下載使用 HTTPS 與 TLS 1.2，並提供套件索引鏡像。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.11">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.10</span><time datetime="2026-11-29">2026-11-29</time><p>使用遞迴型別（如樹和直譯器）的程式碼檢查快了好幾倍。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.10">發行說明</a></p></div>
