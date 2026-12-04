@@ -39,6 +39,7 @@
 ## Shipped
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.13</span><time datetime="2026-12-04">2026-12-04</time><p>The REPL keeps values by their public types and says why a cell crashed; errors state only Nabi's own rules, and forms from other languages are ordinary errors. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.13">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>The REPL and the Jupyter kernel start with every official package, complete only the session's, link packages with dependencies, and save scripts that <code>nabi run</code> runs. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.11</span><time datetime="2026-11-30">2026-11-30</time><p>Status output in the logo's pink, csh and tcsh in the installer, HTTPS with TLS 1.2 for every download, and a package index mirror. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.11">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.10</span><time datetime="2026-11-29">2026-11-29</time><p>Checking code with recursive types, such as trees and interpreters, is many times faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.10">Release notes</a></p></div>

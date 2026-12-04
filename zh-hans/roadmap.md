@@ -39,6 +39,7 @@
 ## 已发布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.13</span><time datetime="2026-12-04">2026-12-04</time><p>REPL 按公开类型保存值并说明单元格崩溃原因；错误只陈述 Nabi 自己的规则，其他语言的写法是普通错误。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.13">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>REPL 与 Jupyter 内核启动时带有全部官方包，只补全会话中的包，可链接有依赖的包，并保存 <code>nabi run</code> 能运行的脚本。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.11</span><time datetime="2026-11-30">2026-11-30</time><p>状态输出改为标志的粉色，安装脚本支持 csh 与 tcsh，所有下载使用 HTTPS 与 TLS 1.2，并提供包索引镜像。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.11">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.10</span><time datetime="2026-11-29">2026-11-29</time><p>使用递归类型（如树和解释器）的代码检查快了好几倍。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.10">发布说明</a></p></div>
