@@ -4,6 +4,21 @@
 
 <div class="rm-legend"><span class="rm-pill now">진행 중</span><span class="rm-pill next">다음</span><span class="rm-pill later">나중</span><span class="rm-pill done">출시됨</span></div>
 
+## 진행 중
+
+<div class="rm">
+<section class="rm-card now">
+<header><span class="rm-ver">0.1.14</span><span class="rm-pill now">진행 중</span></header>
+<h3>수정과 언어 서버</h3>
+<ul>
+<li>언어 서버의 이름 바꾸기와 참조 찾기가 패키지의 모든 파일에 걸쳐 동작</li>
+<li>IPv6 소켓의 <code>set_ttl</code>이 홉 제한을 설정</li>
+<li>타입 오류가 난 값의 <code>reflect::cast</code>가 컴파일러를 멈추는 대신 그 오류를 보고</li>
+<li>줄을 끝내지 않은 출력 뒤의 REPL 값이 새 줄에서 시작, WASI에서 <code>Dir::sync</code>는 아무것도 하지 않음</li>
+</ul>
+</section>
+</div>
+
 ## 다음
 
 <div class="rm">
