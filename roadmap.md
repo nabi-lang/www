@@ -4,6 +4,21 @@
 
 <div class="rm-legend"><span class="rm-pill now">In progress</span><span class="rm-pill next">Next</span><span class="rm-pill later">Later</span><span class="rm-pill done">Shipped</span></div>
 
+## In progress
+
+<div class="rm">
+<section class="rm-card now">
+<header><span class="rm-ver">0.1.14</span><span class="rm-pill now">In progress</span></header>
+<h3>Fixes and the language server</h3>
+<ul>
+<li>The language server renames and finds references across all of a package's files</li>
+<li><code>set_ttl</code> on an IPv6 socket sets its hop limit</li>
+<li><code>reflect::cast</code> of a value with a type error reports that error instead of crashing the compiler</li>
+<li>A REPL value starts its own line after output that did not end one; <code>Dir::sync</code> does nothing on WASI</li>
+</ul>
+</section>
+</div>
+
 ## Next
 
 <div class="rm">

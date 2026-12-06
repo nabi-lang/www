@@ -4,6 +4,21 @@
 
 <div class="rm-legend"><span class="rm-pill now">进行中</span><span class="rm-pill next">下一步</span><span class="rm-pill later">以后</span><span class="rm-pill done">已发布</span></div>
 
+## 进行中
+
+<div class="rm">
+<section class="rm-card now">
+<header><span class="rm-ver">0.1.14</span><span class="rm-pill now">进行中</span></header>
+<h3>修复与语言服务器</h3>
+<ul>
+<li>语言服务器的重命名和查找引用覆盖包的所有文件</li>
+<li>IPv6 套接字上的 <code>set_ttl</code> 设置其跳数限制</li>
+<li>对有类型错误的值调用 <code>reflect::cast</code> 时报告该错误，不再使编译器崩溃</li>
+<li>在未换行的输出之后，REPL 的值另起一行；在 WASI 上 <code>Dir::sync</code> 不做任何事</li>
+</ul>
+</section>
+</div>
+
 ## 下一步
 
 <div class="rm">
