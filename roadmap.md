@@ -70,15 +70,16 @@
 <li><code>regex</code>: linear-time matching (no backtracking), Unicode classes, captures, iteration and replacement</li>
 </ul>
 </section>
-<section class="rm-card next">
-<header><span class="rm-pill next">Next</span></header>
+<section class="rm-card done">
+<header><span class="rm-pill done">Shipped</span></header>
 <h3>Everyday packages</h3>
 <ul>
-<li><code>cli</code>: argument parsing with generated help and subcommands</li>
-<li><code>log</code>: leveled, structured logging with pluggable sinks</li>
-<li><code>compress</code>: deflate, gzip and zstd, streaming</li>
-<li><code>uuid</code>: versions 4 and 7, parsing and formatting</li>
-<li><code>sqlite</code>: SQLite bindings</li>
+<li><code>cli</code>: argument parsing with generated help, subcommands and shell completions</li>
+<li><code>log</code>: leveled, structured logging with pluggable sinks and an env filter</li>
+<li><code>compress</code>: deflate, zlib and gzip, streaming, and zstd decoding; zstd encoding comes next</li>
+<li><code>uuid</code>: versions 4, 7 and 5, parsing and formatting</li>
+<li><code>sqlite</code>: SQLite bindings with the library built in</li>
+<li><code>yaml</code>: YAML 1.2 read and write, with <code>#[derive(Yaml)]</code></li>
 </ul>
 </section>
 </div>

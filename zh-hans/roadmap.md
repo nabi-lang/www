@@ -70,15 +70,16 @@
 <li><code>regex</code>：线性时间匹配（无回溯）、Unicode 字符类、捕获组、迭代和替换</li>
 </ul>
 </section>
-<section class="rm-card next">
-<header><span class="rm-pill next">下一步</span></header>
+<section class="rm-card done">
+<header><span class="rm-pill done">已发布</span></header>
 <h3>常用包</h3>
 <ul>
-<li><code>cli</code>：参数解析，自动生成帮助信息和子命令</li>
-<li><code>log</code>：分级的结构化日志，输出目标可插拔</li>
-<li><code>compress</code>：deflate、gzip 和 zstd，支持流式处理</li>
-<li><code>uuid</code>：版本 4 和 7，解析和格式化</li>
-<li><code>sqlite</code>：SQLite 绑定</li>
+<li><code>cli</code>：参数解析，自动生成帮助信息、子命令和 Shell 补全</li>
+<li><code>log</code>：分级的结构化日志，输出目标可插拔，支持环境变量过滤</li>
+<li><code>compress</code>：deflate、zlib 和 gzip，支持流式处理，以及 zstd 解压；zstd 压缩随后提供</li>
+<li><code>uuid</code>：版本 4、7 和 5，解析和格式化</li>
+<li><code>sqlite</code>：内置库的 SQLite 绑定</li>
+<li><code>yaml</code>：YAML 1.2 读写，支持 <code>#[derive(Yaml)]</code></li>
 </ul>
 </section>
 </div>

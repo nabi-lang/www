@@ -70,15 +70,16 @@
 <li><code>regex</code>: 선형 시간 매칭(백트래킹 없음), 유니코드 클래스, 캡처, 반복과 치환</li>
 </ul>
 </section>
-<section class="rm-card next">
-<header><span class="rm-pill next">다음</span></header>
+<section class="rm-card done">
+<header><span class="rm-pill done">출시됨</span></header>
 <h3>일상용 패키지</h3>
 <ul>
-<li><code>cli</code>: 도움말과 하위 명령을 만들어 주는 인자 파싱</li>
-<li><code>log</code>: 수준별 구조화 로깅, 출력 대상은 교체 가능</li>
-<li><code>compress</code>: deflate, gzip, zstd, 스트리밍</li>
-<li><code>uuid</code>: 버전 4와 7, 파싱과 서식</li>
-<li><code>sqlite</code>: SQLite 바인딩</li>
+<li><code>cli</code>: 도움말, 하위 명령, 셸 자동 완성을 만들어 주는 인자 파싱</li>
+<li><code>log</code>: 수준별 구조화 로깅, 출력 대상은 교체 가능, 환경 변수 필터</li>
+<li><code>compress</code>: deflate, zlib, gzip, 스트리밍, zstd 압축 해제; zstd 압축은 다음 차례</li>
+<li><code>uuid</code>: 버전 4, 7, 5, 파싱과 서식</li>
+<li><code>sqlite</code>: 라이브러리가 함께 빌드되는 SQLite 바인딩</li>
+<li><code>yaml</code>: YAML 1.2 읽기와 쓰기, <code>#[derive(Yaml)]</code></li>
 </ul>
 </section>
 </div>
