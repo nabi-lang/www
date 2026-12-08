@@ -4,21 +4,6 @@
 
 <div class="rm-legend"><span class="rm-pill now">In progress</span><span class="rm-pill next">Next</span><span class="rm-pill later">Later</span><span class="rm-pill done">Shipped</span></div>
 
-## In progress
-
-<div class="rm">
-<section class="rm-card now">
-<header><span class="rm-ver">0.1.14</span><span class="rm-pill now">In progress</span></header>
-<h3>Fixes and the language server</h3>
-<ul>
-<li>The language server renames and finds references across all of a package's files</li>
-<li><code>set_ttl</code> on an IPv6 socket sets its hop limit</li>
-<li><code>reflect::cast</code> of a value with a type error reports that error instead of crashing the compiler</li>
-<li>A REPL value starts its own line after output that did not end one; <code>Dir::sync</code> does nothing on WASI</li>
-</ul>
-</section>
-</div>
-
 ## Next
 
 <div class="rm">
@@ -54,6 +39,7 @@
 ## Shipped
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.14</span><time datetime="2026-12-08">2026-12-08</time><p>A debugger, faster parallel builds, a collector that moves objects while programs run, TLS 1.2, browser programs on the JS event loop, and a much fuller language server. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.14">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.13</span><time datetime="2026-12-04">2026-12-04</time><p>The REPL keeps values by their public types and says why a cell crashed; errors state only Nabi's own rules, and forms from other languages are ordinary errors. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.13">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>The REPL and the Jupyter kernel start with every official package, complete only the session's, link packages with dependencies, and save scripts that <code>nabi run</code> runs. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.11</span><time datetime="2026-11-30">2026-11-30</time><p>Status output in the logo's pink, csh and tcsh in the installer, HTTPS with TLS 1.2 for every download, and a package index mirror. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.11">Release notes</a></p></div>
