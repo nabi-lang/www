@@ -4,21 +4,6 @@
 
 <div class="rm-legend"><span class="rm-pill now">进行中</span><span class="rm-pill next">下一步</span><span class="rm-pill later">以后</span><span class="rm-pill done">已发布</span></div>
 
-## 进行中
-
-<div class="rm">
-<section class="rm-card now">
-<header><span class="rm-ver">0.1.14</span><span class="rm-pill now">进行中</span></header>
-<h3>修复与语言服务器</h3>
-<ul>
-<li>语言服务器的重命名和查找引用覆盖包的所有文件</li>
-<li>IPv6 套接字上的 <code>set_ttl</code> 设置其跳数限制</li>
-<li>对有类型错误的值调用 <code>reflect::cast</code> 时报告该错误，不再使编译器崩溃</li>
-<li>在未换行的输出之后，REPL 的值另起一行；在 WASI 上 <code>Dir::sync</code> 不做任何事</li>
-</ul>
-</section>
-</div>
-
 ## 下一步
 
 <div class="rm">
@@ -54,6 +39,7 @@
 ## 已发布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.14</span><time datetime="2026-12-08">2026-12-08</time><p>调试器、更快的并行构建、在程序运行时移动对象的回收器、TLS 1.2、运行在 JS 事件循环上的浏览器程序，以及功能更完整的语言服务器。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.14">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.13</span><time datetime="2026-12-04">2026-12-04</time><p>REPL 按公开类型保存值并说明单元格崩溃原因；错误只陈述 Nabi 自己的规则，其他语言的写法是普通错误。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.13">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>REPL 与 Jupyter 内核启动时带有全部官方包，只补全会话中的包，可链接有依赖的包，并保存 <code>nabi run</code> 能运行的脚本。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.11</span><time datetime="2026-11-30">2026-11-30</time><p>状态输出改为标志的粉色，安装脚本支持 csh 与 tcsh，所有下载使用 HTTPS 与 TLS 1.2，并提供包索引镜像。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.11">发布说明</a></p></div>
