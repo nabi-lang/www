@@ -70,15 +70,16 @@
 <li><code>regex</code>：線性時間比對（無回溯）、Unicode 字元類別、擷取群組、迭代與取代</li>
 </ul>
 </section>
-<section class="rm-card next">
-<header><span class="rm-pill next">下一步</span></header>
+<section class="rm-card done">
+<header><span class="rm-pill done">已發布</span></header>
 <h3>常用套件</h3>
 <ul>
-<li><code>cli</code>：引數剖析，自動產生說明與子指令</li>
-<li><code>log</code>：分級的結構化日誌，輸出目的地可抽換</li>
-<li><code>compress</code>：deflate、gzip 與 zstd，支援串流處理</li>
-<li><code>uuid</code>：第 4 版與第 7 版，剖析與格式化</li>
-<li><code>sqlite</code>：SQLite 繫結</li>
+<li><code>cli</code>：引數剖析，自動產生說明、子指令與 Shell 自動完成</li>
+<li><code>log</code>：分級的結構化日誌，輸出目的地可抽換，支援環境變數篩選</li>
+<li><code>compress</code>：deflate、zlib 與 gzip，支援串流處理，以及 zstd 解壓縮；zstd 壓縮隨後提供</li>
+<li><code>uuid</code>：第 4、7、5 版，剖析與格式化</li>
+<li><code>sqlite</code>：內建程式庫的 SQLite 繫結</li>
+<li><code>yaml</code>：YAML 1.2 讀寫，支援 <code>#[derive(Yaml)]</code></li>
 </ul>
 </section>
 </div>
