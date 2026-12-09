@@ -39,6 +39,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.15</span><time datetime="2026-12-09">2026-12-09</time><p>stats 패키지를 쓰는 release 빌드를 깨뜨리던 -O2 컴파일러 크래시, 함수 포인터를 통한 가변 인자 호출 수정. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.15">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.14</span><time datetime="2026-12-08">2026-12-08</time><p>디버거, 더 빠른 병렬 빌드, 프로그램 실행 중에 객체를 옮기는 컬렉터, TLS 1.2, JS 이벤트 루프 위의 브라우저 프로그램, 훨씬 풍부해진 언어 서버. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.14">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.13</span><time datetime="2026-12-04">2026-12-04</time><p>REPL이 값을 공개 타입으로 기억하고 셀이 죽은 이유를 알려 줌, 에러는 Nabi 자체 규칙만 말하고 다른 언어의 형태는 일반 에러. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.13">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>REPL과 Jupyter 커널이 공식 패키지 전부와 함께 시작, 세션에 있는 패키지만 자동 완성, 의존성 있는 패키지 링크, <code>nabi run</code>으로 실행되는 스크립트 저장. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">릴리스 노트</a></p></div>

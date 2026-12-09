@@ -39,6 +39,7 @@
 ## 已发布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.15</span><time datetime="2026-12-09">2026-12-09</time><p>修复了在 -O2 下导致使用 stats 包的发布构建失败的编译器崩溃，以及通过函数指针的可变参数调用。<a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.15">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.14</span><time datetime="2026-12-08">2026-12-08</time><p>调试器、更快的并行构建、在程序运行时移动对象的回收器、TLS 1.2、运行在 JS 事件循环上的浏览器程序，以及功能更完整的语言服务器。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.14">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.13</span><time datetime="2026-12-04">2026-12-04</time><p>REPL 按公开类型保存值并说明单元格崩溃原因；错误只陈述 Nabi 自己的规则，其他语言的写法是普通错误。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.13">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>REPL 与 Jupyter 内核启动时带有全部官方包，只补全会话中的包，可链接有依赖的包，并保存 <code>nabi run</code> 能运行的脚本。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">发布说明</a></p></div>
