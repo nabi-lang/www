@@ -39,6 +39,7 @@
 ## 已發布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.1.15</span><time datetime="2026-12-09">2026-12-09</time><p>修正了在 -O2 下導致使用 stats 套件的發佈建置失敗的編譯器當機，以及透過函式指標的可變參數呼叫。<a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.15">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.14</span><time datetime="2026-12-08">2026-12-08</time><p>除錯器、更快的平行建置、在程式執行時搬移物件的回收器、TLS 1.2、執行在 JS 事件迴圈上的瀏覽器程式，以及功能更完整的語言伺服器。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.14">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.13</span><time datetime="2026-12-04">2026-12-04</time><p>REPL 依公開型別保存值並說明儲存格當掉原因；錯誤只陳述 Nabi 自己的規則，其他語言的寫法是一般錯誤。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.13">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.12</span><time datetime="2026-12-01">2026-12-01</time><p>REPL 與 Jupyter 核心啟動時帶有全部官方套件，只補全工作階段中的套件，可連結有相依的套件，並儲存 <code>nabi run</code> 能執行的指令碼。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.12">發行說明</a></p></div>
