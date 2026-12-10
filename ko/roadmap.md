@@ -39,7 +39,7 @@
 ## 출시됨
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.0</span><time datetime="2026-12-10">2026-12-10</time><p>Unix sockets move to <code>net::unix</code> and work on Windows, process groups are one <code>Command</code> method on every OS, and Windows ARM64 gets variadic C definitions and C ABI fixes. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.0">릴리스 노트</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.0</span><time datetime="2026-12-10">2026-12-10</time><p>Unix 소켓이 <code>net::unix</code>로 옮겨 Windows에서도 동작, 프로세스 그룹은 모든 OS에서 <code>Command</code> 메서드 하나, Windows ARM64에 가변 인자 C 함수 정의와 C ABI 수정. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.0">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.15</span><time datetime="2026-12-09">2026-12-09</time><p>stats 패키지를 쓰는 release 빌드를 깨뜨리던 -O2 컴파일러 크래시, 함수 포인터를 통한 가변 인자 호출 수정. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.15">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.14</span><time datetime="2026-12-08">2026-12-08</time><p>디버거, 더 빠른 병렬 빌드, 프로그램 실행 중에 객체를 옮기는 컬렉터, TLS 1.2, JS 이벤트 루프 위의 브라우저 프로그램, 훨씬 풍부해진 언어 서버. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.14">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.13</span><time datetime="2026-12-04">2026-12-04</time><p>REPL이 값을 공개 타입으로 기억하고 셀이 죽은 이유를 알려 줌, 에러는 Nabi 자체 규칙만 말하고 다른 언어의 형태는 일반 에러. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.13">릴리스 노트</a></p></div>
