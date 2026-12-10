@@ -39,6 +39,7 @@
 ## Shipped
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.0</span><time datetime="2026-12-10">2026-12-10</time><p>Unix sockets move to <code>net::unix</code> and work on Windows, process groups are one <code>Command</code> method on every OS, and Windows ARM64 gets variadic C definitions and C ABI fixes. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.0">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.15</span><time datetime="2026-12-09">2026-12-09</time><p>Fixes a compiler crash at -O2 that broke release builds using the stats package, and variadic calls through function pointers. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.15">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.14</span><time datetime="2026-12-08">2026-12-08</time><p>A debugger, faster parallel builds, a collector that moves objects while programs run, TLS 1.2, browser programs on the JS event loop, and a much fuller language server. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.14">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.13</span><time datetime="2026-12-04">2026-12-04</time><p>The REPL keeps values by their public types and says why a cell crashed; errors state only Nabi's own rules, and forms from other languages are ordinary errors. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.13">Release notes</a></p></div>
