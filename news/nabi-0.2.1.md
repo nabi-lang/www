@@ -13,3 +13,5 @@ A patch release of the 0.2 series. Nothing breaks: update and rebuild.
 - The move checker no longer reports a value as sent (E0105) when it was made fresh in a loop body or in another `if` or `match` arm.
 - An incremental build no longer links a function to another function's closure or `async` body after an edit.
 - A failing REPL cell no longer loses a queued blocking job, and no longer hangs or crashes the session when threads are starting.
+
+The full list of changes is in the [release notes](https://github.com/nabi-lang/nabi/releases/tag/v0.2.1).
