@@ -4,12 +4,12 @@
 
 <div class="lead-sm">API docs as one file for package sites, the language server for the browser, a compiler that runs about 3x faster under gVisor, and move-check and REPL fixes. Update with <code>nabi toolchain update</code>, or install again from the <a href="../download.html">download page</a>.</div>
 
-<!-- A draft from the CHANGELOG: title the post after the version,
-     write the Highlights as prose, then drop this comment. -->
+A patch release of the 0.2 series. Nothing breaks: update and rebuild.
 
-- `nabi doc --format nabion|json` writes a package's API as one file, and `nabi doc --sandbox` documents unvetted packages offline with includes confined to the package (#324)
-- Each release ships the language server built for the browser, `nabils-<version>-wasm32.tar.gz` (#325)
-- Nabic reuses at most `NABI_JOBS` worker threads per process; a small compile under gVisor runs about 3x faster (#331)
-- wasm32-wasip2 programs exit with their own exit code (#328)
-
-The full list of changes is in the [release notes](https://github.com/nabi-lang/nabi/releases/tag/v0.2.1).
+- `nabi doc --format nabion` or `--format json` writes a package's whole API as one file, the form package sites read. `nabi doc --sandbox` documents a package you have not vetted: it runs offline, and includes cannot reach outside the package.
+- Each release now ships the language server built for the browser, as `nabils-<version>-wasm32.tar.gz`.
+- The compiler keeps at most `NABI_JOBS` worker threads per process and reuses them. A small compile under gVisor runs about 3x faster.
+- A wasm32-wasip2 program exits with its own exit code.
+- The move checker no longer reports a value as sent (E0105) when it was made fresh in a loop body or in another `if` or `match` arm.
+- An incremental build no longer links a function to another function's closure or `async` body after an edit.
+- A failing REPL cell no longer loses a queued blocking job, and no longer hangs or crashes the session when threads are starting.
