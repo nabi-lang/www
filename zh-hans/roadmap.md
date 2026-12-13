@@ -39,7 +39,7 @@
 ## 已发布
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.2</span><time datetime="2026-12-13">2026-12-13</time><p>Groundwork for games: a frame-paced collector, C bindings for SDL3 and WebGPU headers with constants and enums, <code>thread::sleep_until</code>, and clearer type errors. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.2">发布说明</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.2</span><time datetime="2026-12-13">2026-12-13</time><p>为游戏打基础：按帧运行的回收器，SDL3 与 WebGPU 的 C 绑定，<code>thread::sleep_until</code>，更清楚的类型错误。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.2">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.1</span><time datetime="2026-12-12">2026-12-12</time><p>API 文档写成单个文件，浏览器版语言服务器，gVisor 下编译快约 3 倍，修复移动检查和 REPL。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.1">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.0</span><time datetime="2026-12-10">2026-12-10</time><p>Unix 套接字移到 <code>net::unix</code> 并可在 Windows 上使用，进程组在所有操作系统上由一个 <code>Command</code> 方法设置，Windows ARM64 支持可变参数 C 函数定义并修复了 C ABI。<a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.0">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.1.15</span><time datetime="2026-12-09">2026-12-09</time><p>修复了在 -O2 下导致使用 stats 包的发布构建失败的编译器崩溃，以及通过函数指针的可变参数调用。<a href="https://github.com/nabi-lang/nabi/releases/tag/v0.1.15">发布说明</a></p></div>
