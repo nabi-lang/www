@@ -39,7 +39,7 @@
 ## 已发布
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.3</span><time datetime="2026-12-14">2026-12-14</time><p>Packages for more than one target: per-target native and C entries, bindgen that merges targets into <code>#[cfg]</code> items, js glue for wasm packages, and steadier frame-paced GC pauses. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.3">发布说明</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.3</span><time datetime="2026-12-14">2026-12-14</time><p>面向多个目标的包：按目标区分的原生与 C 条目，把多个目标合并为 <code>#[cfg]</code> 项的 bindgen，wasm 包的 JS 胶水模块，以及更平稳的按帧 GC 停顿。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.3">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.2</span><time datetime="2026-12-13">2026-12-13</time><p>为游戏打基础：按帧运行的回收器，SDL3 与 WebGPU 的 C 绑定，<code>thread::sleep_until</code>，更清楚的类型错误。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.2">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.1</span><time datetime="2026-12-12">2026-12-12</time><p>API 文档写成单个文件，浏览器版语言服务器，gVisor 下编译快约 3 倍，修复移动检查和 REPL。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.1">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.0</span><time datetime="2026-12-10">2026-12-10</time><p>Unix 套接字移到 <code>net::unix</code> 并可在 Windows 上使用，进程组在所有操作系统上由一个 <code>Command</code> 方法设置，Windows ARM64 支持可变参数 C 函数定义并修复了 C ABI。<a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.0">发布说明</a></p></div>
