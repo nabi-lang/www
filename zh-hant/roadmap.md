@@ -39,6 +39,7 @@
 ## 已發布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.3</span><time datetime="2026-12-14">2026-12-14</time><p>Packages for more than one target: per-target native and C entries, bindgen that merges targets into <code>#[cfg]</code> items, js glue for wasm packages, and steadier frame-paced GC pauses. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.3">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.2</span><time datetime="2026-12-13">2026-12-13</time><p>為遊戲打基礎：按影格執行的回收器，SDL3 與 WebGPU 的 C 繫結，<code>thread::sleep_until</code>，更清楚的型別錯誤。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.2">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.1</span><time datetime="2026-12-12">2026-12-12</time><p>API 文件寫成單一檔案，瀏覽器版語言伺服器，gVisor 下編譯快約 3 倍，修正移動檢查和 REPL。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.1">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.0</span><time datetime="2026-12-10">2026-12-10</time><p>Unix 通訊端移到 <code>net::unix</code> 並可在 Windows 上使用，行程群組在所有作業系統上由一個 <code>Command</code> 方法設定，Windows ARM64 支援可變參數 C 函式定義並修正了 C ABI。<a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.0">發行說明</a></p></div>

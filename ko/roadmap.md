@@ -39,6 +39,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.3</span><time datetime="2026-12-14">2026-12-14</time><p>Packages for more than one target: per-target native and C entries, bindgen that merges targets into <code>#[cfg]</code> items, js glue for wasm packages, and steadier frame-paced GC pauses. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.3">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.2</span><time datetime="2026-12-13">2026-12-13</time><p>게임을 위한 기반: 프레임에 맞춰 도는 GC, SDL3·WebGPU용 C 바인딩, <code>thread::sleep_until</code>, 더 알아보기 쉬운 타입 오류. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.2">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.1</span><time datetime="2026-12-12">2026-12-12</time><p>API 문서를 파일 하나로, 브라우저용 언어 서버, gVisor 아래 약 3배 빠른 컴파일, 이동 검사와 REPL 수정. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.1">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.0</span><time datetime="2026-12-10">2026-12-10</time><p>Unix 소켓이 <code>net::unix</code>로 옮겨 Windows에서도 동작, 프로세스 그룹은 모든 OS에서 <code>Command</code> 메서드 하나, Windows ARM64에 가변 인자 C 함수 정의와 C ABI 수정. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.0">릴리스 노트</a></p></div>
