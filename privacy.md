@@ -32,7 +32,7 @@ Pages and the API show your login, display name and avatar next to what you publ
 
 ## The playground
 
-- **Code you run** is sent to the server and compiled and run in an isolated sandbox with no network. Code you edit is also sent, to check it as you type. The source is deleted when the job ends; the compiled program is cached by its content and deleted, oldest first, as the cache fills.
+- **Code you run** is sent to the server and compiled and run in an isolated sandbox with no network; so is code you format or whose compiler output you view. Checking code as you type runs in your browser, and sends nothing. The source is deleted when the job ends; the compiled program is cached by its content and deleted, oldest first, as the cache fills.
 - **Code you share** is stored under its link and is **public and permanent**: anyone with the link can read it. Do not share secrets. To have a shared link removed, write to [privacy@nabi-lang.org](mailto:privacy@nabi-lang.org).
 
 ## Addresses and rate limits
