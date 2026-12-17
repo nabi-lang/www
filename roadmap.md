@@ -39,6 +39,7 @@
 ## Shipped
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.4</span><time datetime="2026-12-17">2026-12-17</time><p>Exact <code>gc::Frame</code> pause reports, <code>Frame::cancel</code>, no offered collections inside <code>no_collect</code> regions, and REPL interrupts that land at once. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.4">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.3</span><time datetime="2026-12-14">2026-12-14</time><p>Packages for more than one target: per-target native and C entries, bindgen that merges targets into <code>#[cfg]</code> items, js glue for wasm packages, and steadier frame-paced GC pauses. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.3">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.2</span><time datetime="2026-12-13">2026-12-13</time><p>Groundwork for games: a frame-paced collector, C bindings for SDL3 and WebGPU headers with constants and enums, <code>thread::sleep_until</code>, and clearer type errors. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.2">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.1</span><time datetime="2026-12-12">2026-12-12</time><p>API docs as one file for package sites, the language server for the browser, a compiler that runs about 3x faster under gVisor, and move-check and REPL fixes. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.1">Release notes</a></p></div>

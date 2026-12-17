@@ -39,6 +39,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.4</span><time datetime="2026-12-17">2026-12-17</time><p>Exact <code>gc::Frame</code> pause reports, <code>Frame::cancel</code>, no offered collections inside <code>no_collect</code> regions, and REPL interrupts that land at once. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.4">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.3</span><time datetime="2026-12-14">2026-12-14</time><p>여러 타깃을 위한 패키지: 타깃별 네이티브·C 항목, 여러 타깃을 <code>#[cfg]</code> 항목으로 합치는 bindgen, wasm 패키지의 JS 연결 모듈, 더 고른 프레임 단위 GC 멈춤. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.3">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.2</span><time datetime="2026-12-13">2026-12-13</time><p>게임을 위한 기반: 프레임에 맞춰 도는 GC, SDL3·WebGPU용 C 바인딩, <code>thread::sleep_until</code>, 더 알아보기 쉬운 타입 오류. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.2">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.1</span><time datetime="2026-12-12">2026-12-12</time><p>API 문서를 파일 하나로, 브라우저용 언어 서버, gVisor 아래 약 3배 빠른 컴파일, 이동 검사와 REPL 수정. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.1">릴리스 노트</a></p></div>
