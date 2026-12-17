@@ -39,7 +39,7 @@
 ## 已发布
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.4</span><time datetime="2026-12-17">2026-12-17</time><p>Exact <code>gc::Frame</code> pause reports, <code>Frame::cancel</code>, no offered collections inside <code>no_collect</code> regions, and REPL interrupts that land at once. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.4">发布说明</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.4</span><time datetime="2026-12-17">2026-12-17</time><p>精确的 <code>gc::Frame</code> 停顿报告，<code>Frame::cancel</code>，<code>no_collect</code> 区域内不再进行的提议回收，以及立即生效的 REPL 中断。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.4">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.3</span><time datetime="2026-12-14">2026-12-14</time><p>面向多个目标的包：按目标区分的原生与 C 条目，把多个目标合并为 <code>#[cfg]</code> 项的 bindgen，wasm 包的 JS 胶水模块，以及更平稳的按帧 GC 停顿。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.3">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.2</span><time datetime="2026-12-13">2026-12-13</time><p>为游戏打基础：按帧运行的回收器，SDL3 与 WebGPU 的 C 绑定，<code>thread::sleep_until</code>，更清楚的类型错误。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.2">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.1</span><time datetime="2026-12-12">2026-12-12</time><p>API 文档写成单个文件，浏览器版语言服务器，gVisor 下编译快约 3 倍，修复移动检查和 REPL。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.1">发布说明</a></p></div>
