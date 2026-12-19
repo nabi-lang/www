@@ -39,7 +39,7 @@
 ## 已发布
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.5</span><time datetime="2026-12-19">2026-12-19</time><p>Download progress bars, faster SIMD mask reductions, safe plugins after unload, child processes that never inherit other threads' pipes, and seven new examples. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.5">发布说明</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.5</span><time datetime="2026-12-19">2026-12-19</time><p>下载进度条，更快的 SIMD 掩码归约，卸载后仍安全的插件，不再继承其他线程管道的子进程，以及七个新示例。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.5">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.4</span><time datetime="2026-12-17">2026-12-17</time><p>精确的 <code>gc::Frame</code> 停顿报告，<code>Frame::cancel</code>，<code>no_collect</code> 区域内不再进行的提议回收，以及立即生效的 REPL 中断。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.4">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.3</span><time datetime="2026-12-14">2026-12-14</time><p>面向多个目标的包：按目标区分的原生与 C 条目，把多个目标合并为 <code>#[cfg]</code> 项的 bindgen，wasm 包的 JS 胶水模块，以及更平稳的按帧 GC 停顿。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.3">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.2</span><time datetime="2026-12-13">2026-12-13</time><p>为游戏打基础：按帧运行的回收器，SDL3 与 WebGPU 的 C 绑定，<code>thread::sleep_until</code>，更清楚的类型错误。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.2">发布说明</a></p></div>
