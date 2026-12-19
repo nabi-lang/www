@@ -39,6 +39,7 @@
 ## 已發布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.5</span><time datetime="2026-12-19">2026-12-19</time><p>Download progress bars, faster SIMD mask reductions, safe plugins after unload, child processes that never inherit other threads' pipes, and seven new examples. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.5">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.4</span><time datetime="2026-12-17">2026-12-17</time><p>精確的 <code>gc::Frame</code> 停頓報告，<code>Frame::cancel</code>，<code>no_collect</code> 區域內不再進行的提議回收，以及立即生效的 REPL 中斷。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.4">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.3</span><time datetime="2026-12-14">2026-12-14</time><p>面向多個目標的套件：依目標區分的原生與 C 項目，把多個目標合併為 <code>#[cfg]</code> 項的 bindgen，wasm 套件的 JS 膠水模組，以及更平穩的按影格 GC 停頓。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.3">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.2</span><time datetime="2026-12-13">2026-12-13</time><p>為遊戲打基礎：按影格執行的回收器，SDL3 與 WebGPU 的 C 繫結，<code>thread::sleep_until</code>，更清楚的型別錯誤。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.2">發行說明</a></p></div>
