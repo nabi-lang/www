@@ -39,6 +39,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.6</span><time datetime="2026-12-20">2026-12-20</time><p>panic 경로가 가운데 끼지 않는 핫 루프, wasm32에서 빌드되는 C 소스, autodiff와 함께 쓰는 단위 연산, cfg로 빠진 import의 더 분명한 오류. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.6">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.5</span><time datetime="2026-12-19">2026-12-19</time><p>다운로드 진행 표시줄, 더 빠른 SIMD 마스크 리덕션, unload 뒤에도 안전한 plugin, 다른 스레드의 파이프를 물려받지 않는 자식 프로세스, 새 예제 일곱 개. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.5">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.4</span><time datetime="2026-12-17">2026-12-17</time><p>정확한 <code>gc::Frame</code> 멈춤 보고, <code>Frame::cancel</code>, <code>no_collect</code> 구간 안에서는 하지 않는 제안 수집, 바로 멈추는 REPL 인터럽트. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.4">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.3</span><time datetime="2026-12-14">2026-12-14</time><p>여러 타깃을 위한 패키지: 타깃별 네이티브·C 항목, 여러 타깃을 <code>#[cfg]</code> 항목으로 합치는 bindgen, wasm 패키지의 JS 연결 모듈, 더 고른 프레임 단위 GC 멈춤. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.3">릴리스 노트</a></p></div>
