@@ -19,7 +19,8 @@
 <header><span class="rm-ver">0.2</span><span class="rm-pill next">다음</span></header>
 <h3>대상 늘리기</h3>
 <ul>
-<li>진행 중인 대상을 실제 하드웨어에서 돌려 본 뒤 지원: Android arm64와 iOS 기기(<code>aarch64-linux-android</code>, <code>aarch64-apple-ios</code>), RISC-V 64 Linux(<code>riscv64gc-unknown-linux-gnu</code>), IBM Power(<code>powerpc64le-unknown-linux-gnu</code>), IBM Z(<code>s390x-unknown-linux-gnu</code>), 임베디드 RISC-V(<code>riscv32imac-unknown-none-elf</code>)</li>
+<li>진행 중인 대상을 실제 하드웨어에서 돌려 본 뒤 지원: Android arm64와 iOS 기기(<code>aarch64-linux-android</code>, <code>aarch64-apple-ios</code>), 임베디드 RISC-V(<code>riscv32imac-unknown-none-elf</code>)</li>
+<li>RISC-V 64 Linux, IBM Power, IBM Z(<code>riscv64gc-unknown-linux-gnu</code>, <code>powerpc64le-unknown-linux-gnu</code>, <code>s390x-unknown-linux-gnu</code>)를 실제 하드웨어에서 검증. 0.2.7부터 qemu로 테스트한 지원 대상입니다</li>
 </ul>
 </section>
 </div>

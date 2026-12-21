@@ -130,7 +130,7 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 
 ## 平台
 
-一个目标在其真实环境中通过测试后即为“已支持”。主机是运行工具链的平台，每个主机都有发布压缩包；构建目标是 `nabi build --target <triple>` 编译的目标平台。
+一个目标在其真实环境中通过测试后即为“已支持”；“已支持（qemu）”的目标在 qemu 下通过测试，尚未在真实硬件上运行过。主机是运行工具链的平台，每个主机都有发布压缩包；构建目标是 `nabi build --target <triple>` 编译的目标平台。
 
 | 主机 | triple | 级别 |
 |------|--------|------|
@@ -155,14 +155,14 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 | WebAssembly，带线程的 WASI preview 1 | `wasm32-wasip1-threads` | 已支持 |
 | Android x86-64（模拟器），API 29+ | `x86_64-linux-android` | 已支持 |
 | iOS 模拟器，Apple 芯片 | `aarch64-apple-ios-sim` | 已支持 |
+| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 已支持（qemu） |
+| Linux IBM Power，小端 | `powerpc64le-unknown-linux-gnu` | 已支持（qemu） |
+| Linux IBM Z | `s390x-unknown-linux-gnu` | 已支持（qemu） |
 | Android arm64 设备 | `aarch64-linux-android` | 进行中 |
 | iOS 设备 | `aarch64-apple-ios` | 进行中 |
-| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 进行中 |
-| Linux IBM Power，小端 | `powerpc64le-unknown-linux-gnu` | 进行中 |
-| Linux IBM Z | `s390x-unknown-linux-gnu` | 进行中 |
 | 嵌入式 RISC-V 32，无操作系统 | `riscv32imac-unknown-none-elf` | 进行中 |
 
-进行中的目标只在模拟环境中运行过；`--target` 会拒绝它们，并说明目前该用什么。[路线图](roadmap.html)把它们排在 0.2 系列。
+“已支持（qemu）”的目标可直接用于 `--target`，每个压缩包都带有它们的运行时；为它们构建时会提示只在 qemu 下测试过。进行中的目标只在模拟环境中运行过或尚未运行；`--target` 会拒绝它们，并说明目前该用什么。[路线图](roadmap.html)把它们排在 0.2 系列。
 
 只需下载适用于你自己机器的那一个压缩包：每个压缩包都带有所有已支持构建目标的运行时，因此在任何主机上都可以用 `nabi build --target <triple>` 为其他目标构建（Apple 目标只能在 macOS 上构建；Android 目标需要 NDK）。`nabic --print target-list` 会列出所有 triple。各目标的要求见[工具](docs:spec/refs-lang/009-tools/index.html)。
 
