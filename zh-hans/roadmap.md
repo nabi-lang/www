@@ -19,7 +19,8 @@
 <header><span class="rm-ver">0.2</span><span class="rm-pill next">下一步</span></header>
 <h3>更多目标</h3>
 <ul>
-<li>进行中的目标，各自在真实硬件上运行后加入：Android arm64 和 iOS 设备（<code>aarch64-linux-android</code>、<code>aarch64-apple-ios</code>）、RISC-V 64 Linux（<code>riscv64gc-unknown-linux-gnu</code>）、IBM Power（<code>powerpc64le-unknown-linux-gnu</code>）、IBM Z（<code>s390x-unknown-linux-gnu</code>）以及嵌入式 RISC-V（<code>riscv32imac-unknown-none-elf</code>）</li>
+<li>进行中的目标，各自在真实硬件上运行后加入：Android arm64 和 iOS 设备（<code>aarch64-linux-android</code>、<code>aarch64-apple-ios</code>）以及嵌入式 RISC-V（<code>riscv32imac-unknown-none-elf</code>）</li>
+<li>在真实硬件上验证 RISC-V 64 Linux、IBM Power 和 IBM Z（<code>riscv64gc-unknown-linux-gnu</code>、<code>powerpc64le-unknown-linux-gnu</code>、<code>s390x-unknown-linux-gnu</code>）；自 0.2.7 起它们是在 qemu 下测试的已支持目标</li>
 </ul>
 </section>
 </div>

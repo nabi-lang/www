@@ -113,7 +113,7 @@ The binaries are not code-signed yet (no macOS notarization, no Windows Authenti
 
 ## Platforms
 
-A target is Supported once its tests pass in a real environment for it. Hosts run the toolchain and have a release archive; build targets are what `nabi build --target <triple>` compiles for.
+A target is Supported once its tests pass in a real environment for it; Supported (qemu) ones pass under qemu and have not run on real hardware yet. Hosts run the toolchain and have a release archive; build targets are what `nabi build --target <triple>` compiles for.
 
 | Host | Triple | Tier |
 |------|--------|------|
@@ -138,14 +138,14 @@ A target is Supported once its tests pass in a real environment for it. Hosts ru
 | WebAssembly, WASI preview 1 with threads | `wasm32-wasip1-threads` | Supported |
 | Android x86-64 (emulator), API 29+ | `x86_64-linux-android` | Supported |
 | iOS simulator, Apple silicon | `aarch64-apple-ios-sim` | Supported |
+| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | Supported (qemu) |
+| Linux IBM Power, little-endian | `powerpc64le-unknown-linux-gnu` | Supported (qemu) |
+| Linux IBM Z | `s390x-unknown-linux-gnu` | Supported (qemu) |
 | Android arm64 devices | `aarch64-linux-android` | In progress |
 | iOS devices | `aarch64-apple-ios` | In progress |
-| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | In progress |
-| Linux IBM Power, little-endian | `powerpc64le-unknown-linux-gnu` | In progress |
-| Linux IBM Z | `s390x-unknown-linux-gnu` | In progress |
 | Embedded RISC-V 32, no OS | `riscv32imac-unknown-none-elf` | In progress |
 
-The targets in progress have run only under emulation; `--target` refuses them and names what to use for now. The [roadmap](roadmap.html) has them for the 0.2 series.
+The Supported (qemu) targets work with `--target` and every archive carries their runtimes; a build for one prints a note that it is tested under qemu only. The targets in progress have run only under emulation or not at all; `--target` refuses them and names what to use for now. The [roadmap](roadmap.html) has them for the 0.2 series.
 
 You download one archive, for your own machine: every archive carries the runtime of every Supported build target, so `nabi build --target <triple>` builds for another from any host (Apple targets only on macOS; Android ones need the NDK). `nabic --print target-list` lists the triples. See [Tools](docs:spec/refs-lang/009-tools/index.html) for what each needs.
 

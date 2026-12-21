@@ -22,7 +22,7 @@ Only the latest series gets fixes and security fixes. Older archives stay downlo
 
 ## Which platforms?
 
-The toolchain runs on 8 hosts: macOS on Apple silicon; Windows 11 on x64 and arm64; Linux on x64 and arm64, with glibc 2.34+ or static musl; and FreeBSD 14+ on x64. It builds for 17 supported targets, which add 32-bit x86 Linux and Windows, 32-bit ARM Linux, three WebAssembly targets, Android x86-64 and the iOS simulator. Six more targets (Android and iOS devices, riscv64, ppc64le, s390x and embedded RISC-V) are in progress: `--target` refuses them until they have run on real hardware. The [download page](download.html#platforms) has the full table.
+The toolchain runs on 8 hosts: macOS on Apple silicon; Windows 11 on x64 and arm64; Linux on x64 and arm64, with glibc 2.34+ or static musl; and FreeBSD 14+ on x64. It builds for 20 supported targets, which add 32-bit x86 Linux and Windows, 32-bit ARM Linux, three WebAssembly targets, Android x86-64, the iOS simulator, and riscv64, ppc64le and s390x Linux (tested under qemu, not yet on real hardware). Three more targets (Android and iOS devices and embedded RISC-V) are in progress: `--target` refuses them until they have run on real hardware. The [download page](download.html#platforms) has the full table.
 
 Intel Macs, 32-bit hosts and FreeBSD on arm64 are not supported.
 

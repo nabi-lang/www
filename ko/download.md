@@ -113,7 +113,7 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 
 ## 플랫폼
 
-대상은 실제 환경에서 테스트를 통과해야 지원 대상이 됩니다. 호스트는 toolchain이 돌아가는 곳으로, 릴리스 압축 파일이 있습니다. 빌드 대상은 `nabi build --target <triple>`이 컴파일하는 대상입니다.
+대상은 실제 환경에서 테스트를 통과해야 지원 대상이 됩니다. 지원 (qemu) 대상은 qemu에서 테스트를 통과했고, 아직 실제 하드웨어에서는 돌려 보지 않았습니다. 호스트는 toolchain이 돌아가는 곳으로, 릴리스 압축 파일이 있습니다. 빌드 대상은 `nabi build --target <triple>`이 컴파일하는 대상입니다.
 
 | 호스트 | triple | 단계 |
 |------|--------|------|
@@ -138,14 +138,14 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 | WebAssembly, 스레드가 있는 WASI preview 1 | `wasm32-wasip1-threads` | 지원 |
 | Android x86-64(에뮬레이터), API 29 이상 | `x86_64-linux-android` | 지원 |
 | iOS 시뮬레이터, Apple 실리콘 | `aarch64-apple-ios-sim` | 지원 |
+| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 지원 (qemu) |
+| Linux IBM Power, 리틀 엔디언 | `powerpc64le-unknown-linux-gnu` | 지원 (qemu) |
+| Linux IBM Z | `s390x-unknown-linux-gnu` | 지원 (qemu) |
 | Android arm64 기기 | `aarch64-linux-android` | 진행 중 |
 | iOS 기기 | `aarch64-apple-ios` | 진행 중 |
-| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 진행 중 |
-| Linux IBM Power, 리틀 엔디언 | `powerpc64le-unknown-linux-gnu` | 진행 중 |
-| Linux IBM Z | `s390x-unknown-linux-gnu` | 진행 중 |
 | 임베디드 RISC-V 32, OS 없음 | `riscv32imac-unknown-none-elf` | 진행 중 |
 
-진행 중인 대상은 에뮬레이션에서만 돌려 봤습니다. `--target`은 이 대상을 받지 않고, 지금은 무엇을 쓰면 되는지 알려 줍니다. [로드맵](roadmap.html)에서 0.2 계열로 잡혀 있습니다.
+지원 (qemu) 대상은 `--target`으로 바로 쓸 수 있고 모든 압축 파일에 런타임이 들어 있습니다. 이 대상으로 빌드하면 qemu에서만 테스트했다는 안내가 나옵니다. 진행 중인 대상은 에뮬레이션에서만 돌려 봤거나 아직 돌려 보지 않았습니다. `--target`은 이 대상을 받지 않고, 지금은 무엇을 쓰면 되는지 알려 줍니다. [로드맵](roadmap.html)에서 0.2 계열로 잡혀 있습니다.
 
 압축 파일은 지금 쓰는 컴퓨터용 하나만 받으면 됩니다. 압축 파일마다 모든 지원 빌드 대상의 런타임이 들어 있어서, 어느 호스트에서든 `nabi build --target <triple>`로 다른 대상용으로 빌드합니다(Apple 대상은 macOS에서만, Android 대상에는 NDK가 필요). triple 목록은 `nabic --print target-list`로 볼 수 있습니다. 대상마다 필요한 것은 [도구](docs:spec/refs-lang/009-tools/index.html)에 있습니다.
 

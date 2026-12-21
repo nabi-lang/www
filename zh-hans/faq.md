@@ -22,7 +22,7 @@ Nabi 源于一个动机：用一门语言完成作者想做的所有事情。它
 
 ## 支持哪些平台？
 
-工具链在 8 个主机上运行：Apple 芯片上的 macOS；x64 和 arm64 上的 Windows 11；x64 和 arm64 上的 Linux（glibc 2.34+ 或静态 musl）；以及 x64 上的 FreeBSD 14+。它可以为 17 个已支持目标构建，在主机之外还包括 32 位 x86 Linux 和 Windows、32 位 ARM Linux、三个 WebAssembly 目标、Android x86-64 和 iOS 模拟器。另有六个目标（Android 和 iOS 设备、riscv64、ppc64le、s390x 和嵌入式 RISC-V）正在进行中：在真实硬件上运行之前，`--target` 会拒绝它们。完整的表格见[下载页面](download.html#平台)。
+工具链在 8 个主机上运行：Apple 芯片上的 macOS；x64 和 arm64 上的 Windows 11；x64 和 arm64 上的 Linux（glibc 2.34+ 或静态 musl）；以及 x64 上的 FreeBSD 14+。它可以为 20 个已支持目标构建，在主机之外还包括 32 位 x86 Linux 和 Windows、32 位 ARM Linux、三个 WebAssembly 目标、Android x86-64、iOS 模拟器，以及 riscv64、ppc64le 和 s390x Linux（在 qemu 下测试，尚未在真实硬件上运行）。另有三个目标（Android 和 iOS 设备以及嵌入式 RISC-V）正在进行中：在真实硬件上运行之前，`--target` 会拒绝它们。完整的表格见[下载页面](download.html#平台)。
 
 不支持 Intel Mac、32 位主机和 arm64 上的 FreeBSD。
 
