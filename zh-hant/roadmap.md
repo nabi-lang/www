@@ -39,7 +39,7 @@
 ## 已發布
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64-bit RISC-V, POWER and IBM Z Linux become supported targets, tested under qemu. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">發行說明</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64 位元 RISC-V、POWER 與 IBM Z Linux 成為受支援的目標，在 qemu 下測試。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.6</span><time datetime="2026-12-20">2026-12-20</time><p>中間不再夾著 panic 路徑的熱迴圈，可為 wasm32 建置的 C 原始碼，能與 autodiff 一起使用的量綱運算，以及對被 cfg 移除的匯入更清楚的錯誤。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.6">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.5</span><time datetime="2026-12-19">2026-12-19</time><p>下載進度列，更快的 SIMD 遮罩歸約，卸載後仍安全的外掛，不再繼承其他執行緒管線的子行程，以及七個新範例。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.5">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.4</span><time datetime="2026-12-17">2026-12-17</time><p>精確的 <code>gc::Frame</code> 停頓報告，<code>Frame::cancel</code>，<code>no_collect</code> 區域內不再進行的提議回收，以及立即生效的 REPL 中斷。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.4">發行說明</a></p></div>
