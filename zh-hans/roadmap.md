@@ -40,6 +40,7 @@
 ## 已发布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.8</span><time datetime="2026-12-21">2026-12-21</time><p>Faster vector and scalar loops on x86_64, and precise async timers on Windows. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.8">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64 位 RISC-V、POWER 和 IBM Z Linux 成为受支持的目标，在 qemu 下测试。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.6</span><time datetime="2026-12-20">2026-12-20</time><p>中间不再夹着 panic 路径的热循环，可为 wasm32 构建的 C 源码，能与 autodiff 一起使用的量纲运算，以及对被 cfg 去掉的导入更清楚的错误。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.6">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.5</span><time datetime="2026-12-19">2026-12-19</time><p>下载进度条，更快的 SIMD 掩码归约，卸载后仍安全的插件，不再继承其他线程管道的子进程，以及七个新示例。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.5">发布说明</a></p></div>
