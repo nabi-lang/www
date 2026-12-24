@@ -32,7 +32,7 @@
 ## 已發布
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.10</span><time datetime="2026-12-24">2026-12-24</time><p>Builds that mix the native and LLVM code generators in one program, to test that they work together. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.10">發行說明</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.10</span><time datetime="2026-12-24">2026-12-24</time><p>可以在同一個程式中混用 Nabi 自己的程式碼產生器與 LLVM，測試兩者能否協同運作。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.10">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>選用的 LLVM 程式碼產生器，以元件形式安裝，並可與 Nabi 自己的程式碼產生器對照檢查。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.8</span><time datetime="2026-12-21">2026-12-21</time><p>x86_64 上更快的向量與純量迴圈，以及 Windows 上更準的非同步計時器。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.8">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64 位元 RISC-V、POWER 與 IBM Z Linux 成為受支援的目標，在 qemu 下測試。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">發行說明</a></p></div>
