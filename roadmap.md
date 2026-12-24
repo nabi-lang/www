@@ -32,6 +32,7 @@
 ## Shipped
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.10</span><time datetime="2026-12-24">2026-12-24</time><p>Builds that mix the native and LLVM code generators in one program, to test that they work together. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.10">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>An optional LLVM code generator, installed as a component and checked against the native one. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.8</span><time datetime="2026-12-21">2026-12-21</time><p>Faster vector and scalar loops on x86_64, and precise async timers on Windows. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.8">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64-bit RISC-V, POWER and IBM Z Linux become supported targets, tested under qemu. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">Release notes</a></p></div>

@@ -32,6 +32,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.10</span><time datetime="2026-12-24">2026-12-24</time><p>Builds that mix the native and LLVM code generators in one program, to test that they work together. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.10">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>선택해서 설치하는 LLVM 코드 생성기가 생기고, 자체 코드 생성기와 결과를 맞춰 볼 수 있게 되었습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.8</span><time datetime="2026-12-21">2026-12-21</time><p>x86_64에서 더 빨라진 벡터·스칼라 루프와 Windows에서 정확해진 비동기 타이머. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.8">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64비트 RISC-V, POWER, IBM Z Linux가 qemu로 검증한 지원 타깃이 되었습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">릴리스 노트</a></p></div>
