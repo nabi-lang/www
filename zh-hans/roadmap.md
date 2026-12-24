@@ -9,14 +9,6 @@
 <div class="rm">
 <section class="rm-card next">
 <header><span class="rm-ver">0.2</span><span class="rm-pill next">下一步</span></header>
-<h3>可选的 LLVM 后端</h3>
-<ul>
-<li>可选的 <code>codegen-llvm</code> 组件，用 <code>nabi component add codegen-llvm</code> 安装，在 <code>nabi.nabion</code> 中按构建配置选择（<code>profile: { "release": { codegen_backend: "llvm" } }</code>），或用 <code>-C codegen-backend=llvm</code> 选择；默认仍是 Nabi 自己的代码生成器</li>
-<li><code>nabi test --cross-check=llvm</code> 用两种代码生成器分别构建测试，并比较它们的输出</li>
-</ul>
-</section>
-<section class="rm-card next">
-<header><span class="rm-ver">0.2</span><span class="rm-pill next">下一步</span></header>
 <h3>更多目标</h3>
 <ul>
 <li>进行中的目标，各自在真实硬件上运行后加入：Android arm64 和 iOS 设备（<code>aarch64-linux-android</code>、<code>aarch64-apple-ios</code>）以及嵌入式 RISC-V（<code>riscv32imac-unknown-none-elf</code>）</li>
@@ -40,6 +32,7 @@
 ## 已发布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>可选的 LLVM 代码生成器，以组件形式安装，并可与 Nabi 自己的代码生成器对照检查。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.8</span><time datetime="2026-12-21">2026-12-21</time><p>x86_64 上更快的向量与标量循环，以及 Windows 上更准的异步计时器。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.8">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64 位 RISC-V、POWER 和 IBM Z Linux 成为受支持的目标，在 qemu 下测试。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.6</span><time datetime="2026-12-20">2026-12-20</time><p>中间不再夹着 panic 路径的热循环，可为 wasm32 构建的 C 源码，能与 autodiff 一起使用的量纲运算，以及对被 cfg 去掉的导入更清楚的错误。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.6">发布说明</a></p></div>

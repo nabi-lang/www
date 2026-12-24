@@ -9,14 +9,6 @@
 <div class="rm">
 <section class="rm-card next">
 <header><span class="rm-ver">0.2</span><span class="rm-pill next">다음</span></header>
-<h3>선택형 LLVM 백엔드</h3>
-<ul>
-<li>선택 설치 구성 요소 <code>codegen-llvm</code>: <code>nabi component add codegen-llvm</code>으로 설치하고, <code>nabi.nabion</code>의 프로필(<code>profile: { "release": { codegen_backend: "llvm" } }</code>)이나 <code>-C codegen-backend=llvm</code>으로 고릅니다. 기본값은 계속 Nabi 자체 코드 생성기입니다</li>
-<li><code>nabi test --cross-check=llvm</code>은 두 코드 생성기로 테스트를 빌드해 출력을 비교합니다</li>
-</ul>
-</section>
-<section class="rm-card next">
-<header><span class="rm-ver">0.2</span><span class="rm-pill next">다음</span></header>
 <h3>대상 늘리기</h3>
 <ul>
 <li>진행 중인 대상을 실제 하드웨어에서 돌려 본 뒤 지원: Android arm64와 iOS 기기(<code>aarch64-linux-android</code>, <code>aarch64-apple-ios</code>), 임베디드 RISC-V(<code>riscv32imac-unknown-none-elf</code>)</li>
@@ -40,6 +32,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>선택해서 설치하는 LLVM 코드 생성기가 생기고, 자체 코드 생성기와 결과를 맞춰 볼 수 있게 되었습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.8</span><time datetime="2026-12-21">2026-12-21</time><p>x86_64에서 더 빨라진 벡터·스칼라 루프와 Windows에서 정확해진 비동기 타이머. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.8">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64비트 RISC-V, POWER, IBM Z Linux가 qemu로 검증한 지원 타깃이 되었습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.6</span><time datetime="2026-12-20">2026-12-20</time><p>panic 경로가 가운데 끼지 않는 핫 루프, wasm32에서 빌드되는 C 소스, autodiff와 함께 쓰는 단위 연산, cfg로 빠진 import의 더 분명한 오류. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.6">릴리스 노트</a></p></div>

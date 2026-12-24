@@ -9,14 +9,6 @@
 <div class="rm">
 <section class="rm-card next">
 <header><span class="rm-ver">0.2</span><span class="rm-pill next">Next</span></header>
-<h3>Optional LLVM backend</h3>
-<ul>
-<li>An optional <code>codegen-llvm</code> component, installed with <code>nabi component add codegen-llvm</code> and selected per profile in <code>nabi.nabion</code> (<code>profile: { "release": { codegen_backend: "llvm" } }</code>) or with <code>-C codegen-backend=llvm</code>; the default stays Nabi's own code generator</li>
-<li><code>nabi test --cross-check=llvm</code> builds the tests with both code generators and compares their output</li>
-</ul>
-</section>
-<section class="rm-card next">
-<header><span class="rm-ver">0.2</span><span class="rm-pill next">Next</span></header>
 <h3>More targets</h3>
 <ul>
 <li>The targets in progress, once each runs on real hardware: Android arm64 and iOS devices (<code>aarch64-linux-android</code>, <code>aarch64-apple-ios</code>) and embedded RISC-V (<code>riscv32imac-unknown-none-elf</code>)</li>
@@ -40,6 +32,7 @@
 ## Shipped
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>An optional LLVM code generator, installed as a component and checked against the native one. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.8</span><time datetime="2026-12-21">2026-12-21</time><p>Faster vector and scalar loops on x86_64, and precise async timers on Windows. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.8">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64-bit RISC-V, POWER and IBM Z Linux become supported targets, tested under qemu. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.6</span><time datetime="2026-12-20">2026-12-20</time><p>Hot loops laid out without panic paths in the middle, C sources that build for wasm32, quantity math that works alongside autodiff, and clearer errors for cfg-dropped imports. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.6">Release notes</a></p></div>
