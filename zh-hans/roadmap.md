@@ -40,6 +40,7 @@
 ## 已发布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>An optional LLVM code generator, installed as a component and checked against the native one. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.8</span><time datetime="2026-12-21">2026-12-21</time><p>x86_64 上更快的向量与标量循环，以及 Windows 上更准的异步计时器。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.8">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64 位 RISC-V、POWER 和 IBM Z Linux 成为受支持的目标，在 qemu 下测试。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.6</span><time datetime="2026-12-20">2026-12-20</time><p>中间不再夹着 panic 路径的热循环，可为 wasm32 构建的 C 源码，能与 autodiff 一起使用的量纲运算，以及对被 cfg 去掉的导入更清楚的错误。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.6">发布说明</a></p></div>
