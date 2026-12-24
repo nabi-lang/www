@@ -9,14 +9,6 @@
 <div class="rm">
 <section class="rm-card next">
 <header><span class="rm-ver">0.2</span><span class="rm-pill next">Next</span></header>
-<h3>Optional LLVM backend</h3>
-<ul>
-<li>An optional <code>codegen-llvm</code> component, installed with <code>nabi component add codegen-llvm</code> and selected per profile in <code>nabi.nabion</code> (<code>profile: { "release": { codegen_backend: "llvm" } }</code>) or with <code>-C codegen-backend=llvm</code>; the default stays Nabi's own code generator</li>
-<li><code>nabi test --cross-check=llvm</code> builds the tests with both code generators and compares their output</li>
-</ul>
-</section>
-<section class="rm-card next">
-<header><span class="rm-ver">0.2</span><span class="rm-pill next">Next</span></header>
 <h3>More targets</h3>
 <ul>
 <li>The targets in progress, once each runs on real hardware: Android arm64 and iOS devices (<code>aarch64-linux-android</code>, <code>aarch64-apple-ios</code>) and embedded RISC-V (<code>riscv32imac-unknown-none-elf</code>)</li>

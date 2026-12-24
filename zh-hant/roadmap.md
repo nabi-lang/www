@@ -9,14 +9,6 @@
 <div class="rm">
 <section class="rm-card next">
 <header><span class="rm-ver">0.2</span><span class="rm-pill next">下一步</span></header>
-<h3>選用的 LLVM 後端</h3>
-<ul>
-<li>選用的 <code>codegen-llvm</code> 元件，以 <code>nabi component add codegen-llvm</code> 安裝，在 <code>nabi.nabion</code> 中依建置設定檔選擇（<code>profile: { "release": { codegen_backend: "llvm" } }</code>），或以 <code>-C codegen-backend=llvm</code> 選擇；預設仍是 Nabi 自己的程式碼產生器</li>
-<li><code>nabi test --cross-check=llvm</code> 以兩種程式碼產生器分別建置測試，並比較兩者的輸出</li>
-</ul>
-</section>
-<section class="rm-card next">
-<header><span class="rm-ver">0.2</span><span class="rm-pill next">下一步</span></header>
 <h3>更多目標</h3>
 <ul>
 <li>進行中的目標，各自在實體硬體上執行後加入：Android arm64 與 iOS 裝置（<code>aarch64-linux-android</code>、<code>aarch64-apple-ios</code>）以及嵌入式 RISC-V（<code>riscv32imac-unknown-none-elf</code>）</li>
@@ -40,7 +32,7 @@
 ## 已發布
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>An optional LLVM code generator, installed as a component and checked against the native one. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">發行說明</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>選用的 LLVM 程式碼產生器，以元件形式安裝，並可與 Nabi 自己的程式碼產生器對照檢查。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.8</span><time datetime="2026-12-21">2026-12-21</time><p>x86_64 上更快的向量與純量迴圈，以及 Windows 上更準的非同步計時器。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.8">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.7</span><time datetime="2026-12-21">2026-12-21</time><p>64 位元 RISC-V、POWER 與 IBM Z Linux 成為受支援的目標，在 qemu 下測試。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.7">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.6</span><time datetime="2026-12-20">2026-12-20</time><p>中間不再夾著 panic 路徑的熱迴圈，可為 wasm32 建置的 C 原始碼，能與 autodiff 一起使用的量綱運算，以及對被 cfg 移除的匯入更清楚的錯誤。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.6">發行說明</a></p></div>
