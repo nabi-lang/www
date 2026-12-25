@@ -155,7 +155,7 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 | WebAssembly，支援執行緒的 WASI preview 1 | `wasm32-wasip1-threads` | 已支援 |
 | Android x86-64（模擬器），API 29+ | `x86_64-linux-android` | 已支援 |
 | iOS 模擬器，Apple 晶片 | `aarch64-apple-ios-sim` | 已支援 |
-| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 已支援（qemu） |
+| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 已支援 |
 | Linux IBM Power，小端序 | `powerpc64le-unknown-linux-gnu` | 已支援（qemu） |
 | Linux IBM Z | `s390x-unknown-linux-gnu` | 已支援（qemu） |
 | Android arm64 裝置 | `aarch64-linux-android` | 進行中 |

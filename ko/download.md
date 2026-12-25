@@ -138,7 +138,7 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 | WebAssembly, 스레드가 있는 WASI preview 1 | `wasm32-wasip1-threads` | 지원 |
 | Android x86-64(에뮬레이터), API 29 이상 | `x86_64-linux-android` | 지원 |
 | iOS 시뮬레이터, Apple 실리콘 | `aarch64-apple-ios-sim` | 지원 |
-| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 지원 (qemu) |
+| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 지원 |
 | Linux IBM Power, 리틀 엔디언 | `powerpc64le-unknown-linux-gnu` | 지원 (qemu) |
 | Linux IBM Z | `s390x-unknown-linux-gnu` | 지원 (qemu) |
 | Android arm64 기기 | `aarch64-linux-android` | 진행 중 |

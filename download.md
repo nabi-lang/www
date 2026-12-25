@@ -138,7 +138,7 @@ A target is Supported once its tests pass in a real environment for it; Supporte
 | WebAssembly, WASI preview 1 with threads | `wasm32-wasip1-threads` | Supported |
 | Android x86-64 (emulator), API 29+ | `x86_64-linux-android` | Supported |
 | iOS simulator, Apple silicon | `aarch64-apple-ios-sim` | Supported |
-| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | Supported (qemu) |
+| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | Supported |
 | Linux IBM Power, little-endian | `powerpc64le-unknown-linux-gnu` | Supported (qemu) |
 | Linux IBM Z | `s390x-unknown-linux-gnu` | Supported (qemu) |
 | Android arm64 devices | `aarch64-linux-android` | In progress |

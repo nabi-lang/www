@@ -22,7 +22,7 @@ Nabi는 한 가지 동기에서 시작했습니다. 만든 사람이 하고 싶�
 
 ## 어떤 플랫폼을 지원하나요?
 
-toolchain은 호스트 8곳에서 돌아갑니다. Apple 실리콘 macOS, x64와 arm64의 Windows 11, x64와 arm64의 Linux(glibc 2.34 이상 또는 정적 musl), x64의 FreeBSD 14 이상입니다. 지원 빌드 대상은 20개로, 여기에 32비트 x86 Linux와 Windows, 32비트 ARM Linux, WebAssembly 대상 셋, Android x86-64, iOS 시뮬레이터, 그리고 riscv64, ppc64le, s390x Linux(qemu에서 테스트, 실제 하드웨어는 아직)가 더해집니다. 대상 3개(Android와 iOS 기기, 임베디드 RISC-V)는 진행 중이며, 실제 하드웨어에서 돌아갈 때까지 `--target`이 받지 않습니다. 전체 표는 [내려받기 페이지](download.html#플랫폼)에 있습니다.
+toolchain은 호스트 8곳에서 돌아갑니다. Apple 실리콘 macOS, x64와 arm64의 Windows 11, x64와 arm64의 Linux(glibc 2.34 이상 또는 정적 musl), x64의 FreeBSD 14 이상입니다. 지원 빌드 대상은 20개로, 여기에 32비트 x86 Linux와 Windows, 32비트 ARM Linux, WebAssembly 대상 셋, Android x86-64, iOS 시뮬레이터, riscv64 Linux, 그리고 ppc64le와 s390x Linux(이 둘은 qemu에서 테스트, 실제 하드웨어는 아직)가 더해집니다. 대상 3개(Android와 iOS 기기, 임베디드 RISC-V)는 진행 중이며, 실제 하드웨어에서 돌아갈 때까지 `--target`이 받지 않습니다. 전체 표는 [내려받기 페이지](download.html#플랫폼)에 있습니다.
 
 Intel Mac, 32비트 호스트, arm64 FreeBSD는 지원하지 않습니다.
 

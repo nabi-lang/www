@@ -22,7 +22,7 @@ Nabi 源自一個動機：用一門語言做到作者想做的所有事。它不
 
 ## 支援哪些平台？
 
-工具鏈可在 8 個主機上執行：Apple 晶片上的 macOS；x64 與 arm64 上的 Windows 11；x64 與 arm64 上的 Linux（glibc 2.34+ 或靜態 musl）；以及 x64 上的 FreeBSD 14+。它能為 20 個已支援目標建置，除了上述主機，還包括 32 位元 x86 Linux 與 Windows、32 位元 ARM Linux、三個 WebAssembly 目標、Android x86-64、iOS 模擬器，以及 riscv64、ppc64le 與 s390x Linux（在 qemu 下測試，尚未在實體硬體上執行）。另有三個目標（Android 與 iOS 裝置以及嵌入式 RISC-V）正在進行中：在實體硬體上執行之前，`--target` 會拒絕它們。完整的表格請見[下載頁面](download.html#平台)。
+工具鏈可在 8 個主機上執行：Apple 晶片上的 macOS；x64 與 arm64 上的 Windows 11；x64 與 arm64 上的 Linux（glibc 2.34+ 或靜態 musl）；以及 x64 上的 FreeBSD 14+。它能為 20 個已支援目標建置，除了上述主機，還包括 32 位元 x86 Linux 與 Windows、32 位元 ARM Linux、三個 WebAssembly 目標、Android x86-64、iOS 模擬器，riscv64 Linux，以及 ppc64le 與 s390x Linux（後兩者在 qemu 下測試，尚未在實體硬體上執行）。另有三個目標（Android 與 iOS 裝置以及嵌入式 RISC-V）正在進行中：在實體硬體上執行之前，`--target` 會拒絕它們。完整的表格請見[下載頁面](download.html#平台)。
 
 不支援 Intel Mac、32 位元主機與 arm64 上的 FreeBSD。
 

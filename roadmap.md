@@ -12,7 +12,7 @@
 <h3>More targets</h3>
 <ul>
 <li>The targets in progress, once each runs on real hardware: Android arm64 and iOS devices (<code>aarch64-linux-android</code>, <code>aarch64-apple-ios</code>) and embedded RISC-V (<code>riscv32imac-unknown-none-elf</code>)</li>
-<li>RISC-V 64 Linux, IBM Power and IBM Z (<code>riscv64gc-unknown-linux-gnu</code>, <code>powerpc64le-unknown-linux-gnu</code>, <code>s390x-unknown-linux-gnu</code>) on real hardware; supported, tested under qemu, since 0.2.7</li>
+<li>IBM Power and IBM Z Linux (<code>powerpc64le-unknown-linux-gnu</code>, <code>s390x-unknown-linux-gnu</code>) on real hardware; supported, tested under qemu, since 0.2.7</li>
 </ul>
 </section>
 </div>
