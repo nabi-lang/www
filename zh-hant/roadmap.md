@@ -32,7 +32,7 @@
 ## 已發布
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.11</span><time datetime="2026-12-25">2026-12-25</time><p>NABION for large and untrusted data: streaming and async reading and writing, much less memory, and field renames in derive. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.11">發行說明</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.11</span><time datetime="2026-12-25">2026-12-25</time><p>更適合處理大型與不可信的 NABION 資料：支援串流與非同步讀寫，記憶體用量大幅減少，derive 可以重新命名欄位。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.11">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.10</span><time datetime="2026-12-24">2026-12-24</time><p>可以在同一個程式中混用 Nabi 自己的程式碼產生器與 LLVM，測試兩者能否協同運作。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.10">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>選用的 LLVM 程式碼產生器，以元件形式安裝，並可與 Nabi 自己的程式碼產生器對照檢查。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.8</span><time datetime="2026-12-21">2026-12-21</time><p>x86_64 上更快的向量與純量迴圈，以及 Windows 上更準的非同步計時器。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.8">發行說明</a></p></div>

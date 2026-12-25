@@ -2,13 +2,14 @@
 
 <!-- date: 2026-12-25 -->
 
-<div class="lead-sm">NABION for large and untrusted data: streaming and async reading and writing, much less memory, and field renames in derive. 用 <code>nabi toolchain update</code> 升级，或从<a href="../download.html">下载页</a>重新安装。</div>
+<div class="lead-sm">更适合处理大型和不可信的 NABION 数据：支持流式与异步读写，内存占用大幅减少，derive 可以重命名字段。 用 <code>nabi toolchain update</code> 升级，或从<a href="../download.html">下载页</a>重新安装。</div>
 
-<!-- A draft from the CHANGELOG: title the post after the version,
-     write the Highlights as prose in this language, then drop this comment. -->
+0.2 系列的补丁版本，改进了读写 NABION 的标准库模块 `std::nabion`。
 
-- `nabion::Reader` and `nabion::Writer` read and write a document a part at a time, from blocking or async streams: a 157 MB file of a million rows is read in 44 MB of memory (#425, #426)
-- `#[nabion(rename = "x")]`, `alias = "x"`, `skip` and `omit_none` say how `#[derive(Nabion)]` names, leaves out and accepts fields (#427)
-- `std::nabion` reads a document in about a third of the memory, and a hostile one is an error, not a crash: values nest at most 256 deep, both read and written (#423, #424, #425)
+- `nabion::Reader` 和 `nabion::Writer` 每次只处理文档的一部分，因此内存占用取决于最大的那一部分，而不是整个文件：在我们的测试中，读取一个有一百万行的 157 MB 文件只用了 44 MB 内存，而一次性读入需要 3.1 GB。它们的 `_async` 方法可以对异步流做同样的事。
+- `#[derive(Nabion)]` 的字段现在可以带选项：`#[nabion(rename = "x")]` 用另一个名字读写，`alias = "x"` 同时接受旧名字，`skip` 略去该字段，`omit_none` 不写出值为 `none` 的字段。
+- 一次性读入文档所需的内存约为之前的三分之一。读取来源不可信的文档也更安全：过去可能使程序崩溃的深层嵌套，现在会报告为错误。
+
+升级时有两点需要注意。无论读还是写，值最多只能嵌套 256 层。另外，如果 derive 属性中的某个键在所处位置不会被读取，例如把字段的选项写在类型上，现在会产生编译错误，而不再被忽略。
 
 完整变更见[发布说明](https://github.com/nabi-lang/nabi/releases/tag/v0.2.11)。

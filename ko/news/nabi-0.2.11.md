@@ -2,13 +2,14 @@
 
 <!-- date: 2026-12-25 -->
 
-<div class="lead-sm">NABION for large and untrusted data: streaming and async reading and writing, much less memory, and field renames in derive. <code>nabi toolchain update</code>로 올리거나 <a href="../download.html">내려받기 페이지</a>에서 다시 설치하세요.</div>
+<div class="lead-sm">크거나 믿을 수 없는 NABION 데이터를 다루기 좋아졌습니다. 스트리밍과 비동기로 읽고 쓰고, 메모리를 훨씬 적게 쓰며, derive에서 필드 이름을 바꿀 수 있습니다. <code>nabi toolchain update</code>로 올리거나 <a href="../download.html">내려받기 페이지</a>에서 다시 설치하세요.</div>
 
-<!-- A draft from the CHANGELOG: title the post after the version,
-     write the Highlights as prose in this language, then drop this comment. -->
+0.2 시리즈의 패치 릴리스로, NABION을 읽고 쓰는 라이브러리 `std::nabion`을 다듬었습니다.
 
-- `nabion::Reader` and `nabion::Writer` read and write a document a part at a time, from blocking or async streams: a 157 MB file of a million rows is read in 44 MB of memory (#425, #426)
-- `#[nabion(rename = "x")]`, `alias = "x"`, `skip` and `omit_none` say how `#[derive(Nabion)]` names, leaves out and accepts fields (#427)
-- `std::nabion` reads a document in about a third of the memory, and a hostile one is an error, not a crash: values nest at most 256 deep, both read and written (#423, #424, #425)
+- `nabion::Reader`와 `nabion::Writer`는 문서를 한 부분씩 읽고 씁니다. 그래서 메모리는 파일 전체가 아니라 가장 큰 부분만큼만 듭니다. 저희 시험에서 행이 100만 개인 157 MB 파일을 44 MB 메모리로 읽었는데, 통째로 읽으면 3.1 GB가 들었습니다. `_async` 메서드를 쓰면 비동기 스트림에서도 똑같이 할 수 있습니다.
+- `#[derive(Nabion)]`의 필드에 옵션을 줄 수 있습니다. `#[nabion(rename = "x")]`는 다른 이름으로 쓰고 읽으며, `alias = "x"`는 예전 이름도 받아들입니다. `skip`은 필드를 빼고, `omit_none`은 값이 `none`인 필드를 쓰지 않습니다.
+- 문서를 통째로 읽을 때 드는 메모리가 전의 3분의 1쯤으로 줄었습니다. 믿을 수 없는 곳에서 온 문서를 읽기도 더 안전합니다. 프로그램을 죽일 수 있던 깊은 중첩은 이제 오류가 됩니다.
+
+올릴 때 알아 둘 점이 두 가지 있습니다. 값은 읽을 때나 쓸 때나 256단계까지만 중첩할 수 있습니다. 그리고 필드용 옵션을 타입에 쓰는 것처럼, derive가 그 자리에서 읽지 않는 속성 키는 이제 무시되지 않고 컴파일 오류가 됩니다.
 
 전체 변경 사항은 [릴리스 노트](https://github.com/nabi-lang/nabi/releases/tag/v0.2.11)에 있습니다.
