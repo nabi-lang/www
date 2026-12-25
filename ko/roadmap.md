@@ -32,6 +32,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.12</span><time datetime="2026-12-25">2026-12-25</time><p>64-bit RISC-V Linux is now tested on real hardware every night, not only under qemu. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.12">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.11</span><time datetime="2026-12-25">2026-12-25</time><p>크거나 믿을 수 없는 NABION 데이터를 다루기 좋아졌습니다. 스트리밍과 비동기로 읽고 쓰고, 메모리를 훨씬 적게 쓰며, derive에서 필드 이름을 바꿀 수 있습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.11">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.10</span><time datetime="2026-12-24">2026-12-24</time><p>한 프로그램 안에서 자체 코드 생성기와 LLVM을 섞어 빌드해, 둘이 함께 잘 동작하는지 시험할 수 있습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.10">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.9</span><time datetime="2026-12-24">2026-12-24</time><p>선택해서 설치하는 LLVM 코드 생성기가 생기고, 자체 코드 생성기와 결과를 맞춰 볼 수 있게 되었습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.9">릴리스 노트</a></p></div>
