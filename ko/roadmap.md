@@ -11,7 +11,7 @@
 <header><span class="rm-ver">0.2</span><span class="rm-pill next">다음</span></header>
 <h3>대상 늘리기</h3>
 <ul>
-<li>진행 중인 대상을 실제 하드웨어에서 돌려 본 뒤 지원: Android arm64와 iOS 기기(<code>aarch64-linux-android</code>, <code>aarch64-apple-ios</code>), 임베디드 RISC-V(<code>riscv32imac-unknown-none-elf</code>)</li>
+<li>임베디드 RISC-V(<code>riscv32imac-unknown-none-elf</code>)를 실제 하드웨어에서 돌려 본 뒤 지원</li>
 <li>IBM Power, IBM Z Linux(<code>powerpc64le-unknown-linux-gnu</code>, <code>s390x-unknown-linux-gnu</code>)를 실제 하드웨어에서 검증. 0.2.7부터 qemu로 테스트한 지원 대상입니다</li>
 </ul>
 </section>
@@ -32,7 +32,7 @@
 ## 출시됨
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android phones and tablets and iPhones and iPads are supported targets, tested on real devices. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">릴리스 노트</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android 휴대폰과 태블릿, iPhone과 iPad를 이제 정식 지원하며, 실제 기기에서 테스트했습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.12</span><time datetime="2026-12-25">2026-12-25</time><p>64비트 RISC-V Linux를 이제 qemu뿐 아니라 실제 하드웨어에서도 매일 밤 테스트합니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.12">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.11</span><time datetime="2026-12-25">2026-12-25</time><p>크거나 믿을 수 없는 NABION 데이터를 다루기 좋아졌습니다. 스트리밍과 비동기로 읽고 쓰고, 메모리를 훨씬 적게 쓰며, derive에서 필드 이름을 바꿀 수 있습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.11">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.10</span><time datetime="2026-12-24">2026-12-24</time><p>한 프로그램 안에서 자체 코드 생성기와 LLVM을 섞어 빌드해, 둘이 함께 잘 동작하는지 시험할 수 있습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.10">릴리스 노트</a></p></div>

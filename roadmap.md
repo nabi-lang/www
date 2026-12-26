@@ -11,7 +11,7 @@
 <header><span class="rm-ver">0.2</span><span class="rm-pill next">Next</span></header>
 <h3>More targets</h3>
 <ul>
-<li>The targets in progress, once each runs on real hardware: Android arm64 and iOS devices (<code>aarch64-linux-android</code>, <code>aarch64-apple-ios</code>) and embedded RISC-V (<code>riscv32imac-unknown-none-elf</code>)</li>
+<li>Embedded RISC-V (<code>riscv32imac-unknown-none-elf</code>), once it runs on real hardware</li>
 <li>IBM Power and IBM Z Linux (<code>powerpc64le-unknown-linux-gnu</code>, <code>s390x-unknown-linux-gnu</code>) on real hardware; supported, tested under qemu, since 0.2.7</li>
 </ul>
 </section>
@@ -32,7 +32,7 @@
 ## Shipped
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android phones and tablets and iPhones and iPads are supported targets, tested on real devices. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">Release notes</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android phones and tablets, iPhones and iPads are now supported targets, tested on real devices. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.12</span><time datetime="2026-12-25">2026-12-25</time><p>64-bit RISC-V Linux is now tested on real hardware every night, not only under qemu. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.12">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.11</span><time datetime="2026-12-25">2026-12-25</time><p>NABION for large and untrusted data: streaming and async reading and writing, much less memory, and field renames in derive. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.11">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.10</span><time datetime="2026-12-24">2026-12-24</time><p>Builds that mix the native and LLVM code generators in one program, to test that they work together. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.10">Release notes</a></p></div>
