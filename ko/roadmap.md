@@ -32,6 +32,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android phones and tablets and iPhones and iPads are supported targets, tested on real devices. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.12</span><time datetime="2026-12-25">2026-12-25</time><p>64비트 RISC-V Linux를 이제 qemu뿐 아니라 실제 하드웨어에서도 매일 밤 테스트합니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.12">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.11</span><time datetime="2026-12-25">2026-12-25</time><p>크거나 믿을 수 없는 NABION 데이터를 다루기 좋아졌습니다. 스트리밍과 비동기로 읽고 쓰고, 메모리를 훨씬 적게 쓰며, derive에서 필드 이름을 바꿀 수 있습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.11">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.10</span><time datetime="2026-12-24">2026-12-24</time><p>한 프로그램 안에서 자체 코드 생성기와 LLVM을 섞어 빌드해, 둘이 함께 잘 동작하는지 시험할 수 있습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.10">릴리스 노트</a></p></div>

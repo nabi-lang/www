@@ -32,6 +32,7 @@
 ## 已发布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android phones and tablets and iPhones and iPads are supported targets, tested on real devices. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.12</span><time datetime="2026-12-25">2026-12-25</time><p>64 位 RISC-V Linux 现在每晚都在真实硬件上测试，而不再只在 qemu 下测试。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.12">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.11</span><time datetime="2026-12-25">2026-12-25</time><p>更适合处理大型和不可信的 NABION 数据：支持流式与异步读写，内存占用大幅减少，derive 可以重命名字段。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.11">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.10</span><time datetime="2026-12-24">2026-12-24</time><p>可以在同一个程序中混用 Nabi 自己的代码生成器和 LLVM，测试两者能否协同工作。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.10">发布说明</a></p></div>
