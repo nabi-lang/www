@@ -32,6 +32,7 @@
 ## Shipped
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>Release WebAssembly modules are up to 18 times smaller, and small programs compile a quarter faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.14</span><time datetime="2026-12-27">2026-12-27</time><p>Intel Macs are a supported target, and async WASI programs no longer hang after a socket is closed. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.14">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android phones and tablets, iPhones and iPads are now supported targets, tested on real devices. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.12</span><time datetime="2026-12-25">2026-12-25</time><p>64-bit RISC-V Linux is now tested on real hardware every night, not only under qemu. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.12">Release notes</a></p></div>
