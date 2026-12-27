@@ -2,12 +2,12 @@
 
 <!-- date: 2026-12-27 -->
 
-<div class="lead-sm">Intel Macs are a supported target, and async WASI programs no longer hang after a socket is closed. 用 <code>nabi toolchain update</code> 升級，或從<a href="../download.html">下載頁</a>重新安裝。</div>
+<div class="lead-sm">Intel Mac 現在是受支援的建置目標，非同步 WASI 程式在關閉 socket 後不再停住。 用 <code>nabi toolchain update</code> 升級，或從<a href="../download.html">下載頁</a>重新安裝。</div>
 
-<!-- A draft from the CHANGELOG: title the post after the version,
-     write the Highlights as prose in this language, then drop this comment. -->
+0.2 系列的一個小修補版本：一個新目標與一處修正。
 
-- `nabi build --target x86_64-apple-darwin` builds for Intel Macs with macOS 10.12 and later, from an Apple silicon Mac; the test corpus runs on an Intel Mac every night (#443)
-- An async WASI program that closed a socket another task had waited for could hang at full CPU; it no longer does (#442)
+在 Apple 晶片的 Mac 上，`nabi build --target x86_64-apple-darwin` 為執行 macOS 10.12 以上版本的 Intel Mac 建置程式。macOS 的發行壓縮檔都帶有所需的執行階段，無須另外安裝。發行之前，完整的測試語料在一台執行 macOS 26 的 Intel Mac 上以 `-O0` 與 `-O2` 跑過，現在每晚都會執行。工具鏈本身仍需要 Apple 晶片的 Mac；沒有給 Intel Mac 的發行壓縮檔。
+
+修正針對使用 WASI 的 WebAssembly 非同步程式。程式關閉一個執行階段仍在監看的 socket 時，可能不再推進，並一直占滿一個 CPU 核心。更早的版本也有這個錯誤，如果你在 WASI 下執行網路程式，請升級。
 
 完整變更見[發行說明](https://github.com/nabi-lang/nabi/releases/tag/v0.2.14)。
