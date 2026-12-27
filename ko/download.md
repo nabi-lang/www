@@ -129,6 +129,7 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 | 빌드 대상 | triple | 단계 |
 |--------------|--------|------|
 | 위의 호스트 8곳 | | 지원 |
+| macOS, Intel, 10.12 이상 | `x86_64-apple-darwin` | 지원 |
 | Linux x86, 32비트 | `i686-unknown-linux-gnu` | 지원 |
 | Windows x86, 32비트 | `i686-pc-windows-msvc` | 지원 |
 | Linux ARMv7, 하드 플로트 | `armv7-unknown-linux-gnueabihf` | 지원 |
@@ -156,4 +157,4 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 - FreeBSD: x86_64의 FreeBSD 14 이상, 그리고 설치 스크립트에 쓸 `curl`(`pkg install curl`).
 - Windows: x64 또는 arm64의 Windows 11. 그 밖에는 없음.
 
-Intel Mac과 arm64 FreeBSD는 릴리스 압축 파일이 없고 대상도 아닙니다. 모든 릴리스와 릴리스 노트는 [GitHub](https://github.com/nabi-lang/nabi/releases)에 있습니다. 궁금한 점: [FAQ](faq.html). 다음: [시작하기](docs:learn/01-getting-started.html).
+Intel Mac용 릴리스 압축 파일은 없으며, Intel Mac용 프로그램은 Apple 실리콘 Mac에서 빌드합니다. arm64 FreeBSD는 압축 파일이 없고 대상도 아닙니다. 모든 릴리스와 릴리스 노트는 [GitHub](https://github.com/nabi-lang/nabi/releases)에 있습니다. 궁금한 점: [FAQ](faq.html). 다음: [시작하기](docs:learn/01-getting-started.html).
