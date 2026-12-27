@@ -32,7 +32,7 @@
 ## 已发布
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>A loop that could run once too often in an optimized build is fixed, and sorting, dict counting, text operations and <code>nabi check</code> are several times faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">发布说明</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>修复了优化构建中循环可能多执行一次的错误；排序、字典计数、文本操作和 <code>nabi check</code> 快了数倍。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>发布构建的 WebAssembly 模块最多缩小到原来的十八分之一，小程序的编译时间减少四分之一。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.14</span><time datetime="2026-12-27">2026-12-27</time><p>Intel Mac 现在是受支持的构建目标，异步 WASI 程序在关闭套接字后不再挂起。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.14">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android 手机和平板、iPhone 和 iPad 现在是受支持的目标，并已在真实设备上测试。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">发布说明</a></p></div>

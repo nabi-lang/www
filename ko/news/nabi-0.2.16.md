@@ -2,13 +2,14 @@
 
 <!-- date: 2026-12-27 -->
 
-<div class="lead-sm">A loop that could run once too often in an optimized build is fixed, and sorting, dict counting, text operations and <code>nabi check</code> are several times faster. <code>nabi toolchain update</code>로 올리거나 <a href="../download.html">내려받기 페이지</a>에서 다시 설치하세요.</div>
+<div class="lead-sm">최적화 빌드에서 반복문이 한 번 더 돌 수 있던 버그를 고쳤고, 정렬과 딕셔너리 집계, 문자열 처리, <code>nabi check</code>가 몇 배 빨라졌습니다. <code>nabi toolchain update</code>로 올리거나 <a href="../download.html">내려받기 페이지</a>에서 다시 설치하세요.</div>
 
-<!-- A draft from the CHANGELOG: title the post after the version,
-     write the Highlights as prose in this language, then drop this comment. -->
+**업데이트한 뒤 릴리스 프로그램을 다시 빌드해 주세요.** 오류 없이 틀린 결과가 나올 수 있던 버그를 고쳤습니다. 0.1.0부터 0.2.15까지 모든 버전에 있던 버그입니다.
 
-- **Wrong results fixed; rebuild release programs.** In every version since 0.1.0, a `loop` or `while true` that adds one to its counter and then tests it with `>=`, as in `loop { i += 1; if i >= n { break; } }`, could run one round too many at `-O1` and above, with no error. `for` loops, `while i < n` and `-O0` builds were right (#452)
-- Sorting a list of integers is about six times faster, a matrix product up to four times, and counting words in a dict about twice (#451, #453)
-- The first `nabi check` of a package that computes tables at compile time takes 0.7 s instead of 7.7 in our largest case, and checking an unchanged package takes 0.06 s instead of 0.74 (#450)
+카운터에 1을 더한 다음 `>=`로 검사하는 `loop`나 `while true`가 해당합니다. 예를 들면 `loop { i += 1; if i >= n { break; } }`입니다. `nabi build --release`를 포함한 `-O1` 이상에서 이런 반복문 중 일부가 한 번 더 돌았습니다. `for`, `while i < n`, `-O0` 빌드는 항상 올바르게 동작했습니다. 소스는 고칠 필요가 없고, 0.2.16으로 다시 빌드하면 됩니다.
+
+나머지는 속도 개선입니다. 수치는 Apple 실리콘 Mac에서 쟀습니다. 정수 리스트 정렬이 약 6배 빨라졌습니다. 행렬 곱처럼 `xs[i * n + j]`를 도는 반복문은 최대 4배 빨라졌습니다. `d[word, default: 0] += 1`로 셀 때는 키를 한 번만 찾아, 걸리는 시간이 절반 아래로 줄었습니다. `find`, `replace`, `join`, `trim`, hex, base64도 빨라졌습니다.
+
+도구를 기다리는 시간도 줄었습니다. 컴파일할 때 큰 표를 계산하는 플레이그라운드의 첫 `nabi check`가 7.7초에서 0.7초가 되었습니다. 바뀐 것이 없는 큰 패키지의 검사는 0.74초에서 0.06초로 줄었고, 큰 패키지에서 언어 서버가 수정 내용을 검사하는 속도는 3배에서 10배 빨라졌습니다.
 
 전체 변경 사항은 [릴리스 노트](https://github.com/nabi-lang/nabi/releases/tag/v0.2.16)에 있습니다.
