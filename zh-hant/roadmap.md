@@ -32,6 +32,7 @@
 ## 已發布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>A loop that could run once too often in an optimized build is fixed, and sorting, dict counting, text operations and <code>nabi check</code> are several times faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>發行建置的 WebAssembly 模組最多縮小到原來的十八分之一，小程式的編譯時間減少四分之一。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.14</span><time datetime="2026-12-27">2026-12-27</time><p>Intel Mac 現在是受支援的建置目標，非同步 WASI 程式在關閉 socket 後不再停住。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.14">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android 手機與平板、iPhone 與 iPad 現在是受支援的目標，並已在實體裝置上測試。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">發行說明</a></p></div>

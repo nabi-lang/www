@@ -32,6 +32,7 @@
 ## Shipped
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>A loop that could run once too often in an optimized build is fixed, and sorting, dict counting, text operations and <code>nabi check</code> are several times faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>Release WebAssembly modules are up to 18 times smaller, and small programs compile a quarter faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.14</span><time datetime="2026-12-27">2026-12-27</time><p>Intel Macs are a supported target, and async WASI programs no longer hang after a socket is closed. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.14">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android phones and tablets, iPhones and iPads are now supported targets, tested on real devices. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">Release notes</a></p></div>
