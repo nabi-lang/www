@@ -32,7 +32,7 @@
 ## 출시됨
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>Release WebAssembly modules are up to 18 times smaller, and small programs compile a quarter faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">릴리스 노트</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>릴리스 빌드한 WebAssembly 모듈이 최대 18배 작아지고, 작은 프로그램의 컴파일 시간이 4분의 1 줄었습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.14</span><time datetime="2026-12-27">2026-12-27</time><p>Intel Mac을 이제 정식 빌드 대상으로 지원하고, 비동기 WASI 프로그램이 소켓을 닫은 뒤 멈추던 문제를 고쳤습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.14">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.13</span><time datetime="2026-12-26">2026-12-26</time><p>Android 휴대폰과 태블릿, iPhone과 iPad를 이제 정식 지원하며, 실제 기기에서 테스트했습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.13">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.12</span><time datetime="2026-12-25">2026-12-25</time><p>64비트 RISC-V Linux를 이제 qemu뿐 아니라 실제 하드웨어에서도 매일 밤 테스트합니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.12">릴리스 노트</a></p></div>
