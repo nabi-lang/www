@@ -129,6 +129,7 @@ A target is Supported once its tests pass in a real environment for it; Supporte
 | Build target | Triple | Tier |
 |--------------|--------|------|
 | The eight hosts above | | Supported |
+| macOS, Intel, 10.12+ | `x86_64-apple-darwin` | Supported |
 | Linux x86, 32-bit | `i686-unknown-linux-gnu` | Supported |
 | Windows x86, 32-bit | `i686-pc-windows-msvc` | Supported |
 | Linux ARMv7, hard float | `armv7-unknown-linux-gnueabihf` | Supported |
@@ -156,4 +157,4 @@ You download one archive, for your own machine: every archive carries the runtim
 - FreeBSD: FreeBSD 14 or later on x86_64, and `curl` for the install script (`pkg install curl`).
 - Windows: Windows 11, on x64 or arm64; nothing else.
 
-Intel Macs and FreeBSD on arm64 have no release archive and are not a target. Every release, with its notes, is on [GitHub](https://github.com/nabi-lang/nabi/releases). Questions: the [FAQ](faq.html). Next: [Getting started](docs:learn/01-getting-started.html).
+Intel Macs have no release archive: build for them on an Apple silicon Mac. FreeBSD on arm64 has none either and is not a target. Every release, with its notes, is on [GitHub](https://github.com/nabi-lang/nabi/releases). Questions: the [FAQ](faq.html). Next: [Getting started](docs:learn/01-getting-started.html).

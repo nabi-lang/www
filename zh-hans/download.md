@@ -146,6 +146,7 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 | 构建目标 | triple | 级别 |
 |--------------|--------|------|
 | 上述 8 个主机 | | 已支持 |
+| macOS，Intel，10.12+ | `x86_64-apple-darwin` | 已支持 |
 | Linux x86，32 位 | `i686-unknown-linux-gnu` | 已支持 |
 | Windows x86，32 位 | `i686-pc-windows-msvc` | 已支持 |
 | Linux ARMv7，硬浮点 | `armv7-unknown-linux-gnueabihf` | 已支持 |
@@ -173,4 +174,4 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 - FreeBSD：x86_64 上的 FreeBSD 14 或更高版本，安装脚本还需要 `curl`（`pkg install curl`）。
 - Windows：x64 或 arm64 上的 Windows 11；无其他要求。
 
-Intel Mac 和 arm64 上的 FreeBSD 没有发布压缩包，也不是构建目标。所有版本及其发布说明都在 [GitHub](https://github.com/nabi-lang/nabi/releases) 上。有疑问请看[常见问题](faq.html)。下一步：[入门](docs:learn/01-getting-started.html)。
+Intel Mac 没有发布压缩包：请在 Apple 芯片的 Mac 上为它构建。arm64 上的 FreeBSD 也没有发布压缩包，且不是构建目标。所有版本及其发布说明都在 [GitHub](https://github.com/nabi-lang/nabi/releases) 上。有疑问请看[常见问题](faq.html)。下一步：[入门](docs:learn/01-getting-started.html)。
