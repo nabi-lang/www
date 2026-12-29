@@ -32,6 +32,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.17</span><time datetime="2026-12-29">2026-12-29</time><p>Garbage collection pauses on large heaps are several times shorter, a heap profiler shows what uses memory, tests can take generated inputs, and 128-bit integers are in. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.17">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>최적화 빌드에서 반복문이 한 번 더 돌 수 있던 버그를 고쳤고, 정렬과 딕셔너리 집계, 문자열 처리, <code>nabi check</code>가 몇 배 빨라졌습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>릴리스 빌드한 WebAssembly 모듈이 최대 18배 작아지고, 작은 프로그램의 컴파일 시간이 4분의 1 줄었습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.14</span><time datetime="2026-12-27">2026-12-27</time><p>Intel Mac을 이제 정식 빌드 대상으로 지원하고, 비동기 WASI 프로그램이 소켓을 닫은 뒤 멈추던 문제를 고쳤습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.14">릴리스 노트</a></p></div>
