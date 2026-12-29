@@ -2,15 +2,16 @@
 
 <!-- date: 2026-12-29 -->
 
-<div class="lead-sm">Garbage collection pauses on large heaps are several times shorter, a heap profiler shows what uses memory, tests can take generated inputs, and 128-bit integers are in. <code>nabi toolchain update</code>로 올리거나 <a href="../download.html">내려받기 페이지</a>에서 다시 설치하세요.</div>
+<div class="lead-sm"><code>nabi run --heap-profile</code>로 프로그램이 메모리를 어디에 쓰는지 볼 수 있고, 테스트가 매개변수를 받으며, 128비트 정수가 생겼고, 큰 힙에서 GC 멈춤이 훨씬 짧아졌습니다. <code>nabi toolchain update</code>로 올리거나 <a href="../download.html">내려받기 페이지</a>에서 다시 설치하세요.</div>
 
-<!-- A draft from the CHANGELOG: title the post after the version,
-     write the Highlights as prose in this language, then drop this comment. -->
+**메모리를 어디에 쓰는지 볼 수 있습니다.** `nabi run --heap-profile`은 프로그램을 실행한 뒤, 메모리를 가장 많이 쓴 무렵에 어떤 타입이 메모리를 차지했는지, 무엇이 그것을 살려 두었는지, 어느 줄이 할당했는지 출력합니다. 서버라면 `nabi build --heap-profile`로 빌드해 `NABIR_HEAP_PROFILE=<file>`을 주고 시작하세요. 파일에는 힙이 가장 컸을 무렵의 상태가 남고, `nabi inspect <file>`로 볼 수 있습니다.
 
-- Garbage collection pauses are shorter on large heaps: with 1 GB live, the longest went from 79 to 12 ms on a machine with several cores (#460)
-- `nabi run --heap-profile` records what uses the heap and what keeps it alive, and `nabi inspect` prints it (#459)
-- A `#[test]` function may take parameters: `nabi test` runs it on generated inputs and shows the smallest that fails (#459)
-- `i128` and `u128`, `**` on `int`, and calling a method that every term of a sum type has (#457)
-- A program whose dependencies store values into `any`, such as `log` next to `http`, could fail to build depending on their order; it no longer does (#458)
+**테스트가 매개변수를 받습니다.** `#[test]` 함수에 `xs: List<i64>` 같은 매개변수를 적으면 `nabi test`가 입력 100개를 만들어 실행합니다. 실패하면 같은 방식으로 실패하는 가장 작은 입력을 찾아, 그 입력을 다시 만드는 시드와 함께 보여 줍니다. 직접 만든 타입에는 `#[derive(Generate)]`를 붙이면 됩니다.
 
-전체 변경 사항은 [릴리스 노트](https://github.com/nabi-lang/nabi/releases/tag/v0.2.17)에 있습니다.
+**언어에서 달라진 점입니다.** 128비트 정수 `i128`과 `u128`이 생겼습니다. `int`에 `**`를 쓸 수 있습니다. `A`와 `B`에 모두 있는 메서드는 `match` 없이 `A | B` 값에서 바로 부를 수 있습니다.
+
+**GC 멈춤이 짧아졌습니다.** 살아 있는 객체가 1 GB일 때 가장 긴 멈춤이 79 ms에서 12 ms로 줄었습니다. 12코어 Apple 실리콘 Mac에서 잰 값이고, 코어가 한두 개이면 효과가 더 작습니다.
+
+무작위 프로그램을 만들어 최적화 수준마다 결과를 비교하는 도구와, Nabi로 쓴 작은 웹 서비스도 만들었습니다. 이 둘로 찾은 버그를 고쳤습니다. 취소된 TLS 핸드셰이크가 소켓을 닫지 않던 버그와, `nabi.nabion`에 적은 의존성의 순서에 따라 빌드가 실패하던 버그가 그중 일부입니다.
+
+LLVM 코드 생성기를 쓴다면 컴포넌트를 다시 설치하세요. 컴파일러와 버전이 같아야 합니다. 전체 변경 사항은 [릴리스 노트](https://github.com/nabi-lang/nabi/releases/tag/v0.2.17)에 있습니다.

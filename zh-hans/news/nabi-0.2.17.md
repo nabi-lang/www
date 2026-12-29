@@ -2,15 +2,16 @@
 
 <!-- date: 2026-12-29 -->
 
-<div class="lead-sm">Garbage collection pauses on large heaps are several times shorter, a heap profiler shows what uses memory, tests can take generated inputs, and 128-bit integers are in. 用 <code>nabi toolchain update</code> 升级，或从<a href="../download.html">下载页</a>重新安装。</div>
+<div class="lead-sm"><code>nabi run --heap-profile</code> 显示程序的内存用在哪里，测试可以带参数，新增 128 位整数，大堆上的垃圾回收停顿也短了很多。用 <code>nabi toolchain update</code> 升级，或从<a href="../download.html">下载页</a>重新安装。</div>
 
-<!-- A draft from the CHANGELOG: title the post after the version,
-     write the Highlights as prose in this language, then drop this comment. -->
+**查看内存用在哪里。** `nabi run --heap-profile` 运行你的程序，然后打印内存占用最多时哪些类型占着内存、是什么使它们存活，以及是哪些行分配了它们。对于服务器，用 `nabi build --heap-profile` 构建，并以 `NABIR_HEAP_PROFILE=<file>` 启动：该文件保存堆接近最大时的状态，用 `nabi inspect <file>` 查看。
 
-- Garbage collection pauses are shorter on large heaps: with 1 GB live, the longest went from 79 to 12 ms on a machine with several cores (#460)
-- `nabi run --heap-profile` records what uses the heap and what keeps it alive, and `nabi inspect` prints it (#459)
-- A `#[test]` function may take parameters: `nabi test` runs it on generated inputs and shows the smallest that fails (#459)
-- `i128` and `u128`, `**` on `int`, and calling a method that every term of a sum type has (#457)
-- A program whose dependencies store values into `any`, such as `log` next to `http`, could fail to build depending on their order; it no longer does (#458)
+**带参数的测试。** 给 `#[test]` 函数写一个参数，例如 `xs: List<i64>`，`nabi test` 就会用 100 个生成的输入来运行它。如果有输入失败，它会寻找以同样方式失败的最小输入，并连同能再次生成它的种子一起打印。自己的类型加上 `#[derive(Generate)]` 即可。
 
-完整变更见[发布说明](https://github.com/nabi-lang/nabi/releases/tag/v0.2.17)。
+**语言方面。** `i128` 和 `u128` 是新的 128 位整数。`**` 可以用于 `int`。`A` 和 `B` 都有的方法，可以直接在 `A | B` 类型的值上调用，无需 `match`。
+
+**更短的停顿。** 存活对象为 1 GB 时，最长的垃圾回收停顿从 79 毫秒降到 12 毫秒，在 12 核的 Apple 芯片 Mac 上测得。只有一两个核心时，改善较小。
+
+我们还写了一个生成随机程序并比较各优化级别结果的工具，以及一个用 Nabi 编写的小型 Web 服务。它们发现的错误已经修复，其中包括：TLS 握手被取消时没有关闭套接字，以及构建会因 `nabi.nabion` 中依赖的顺序而失败。
+
+如果你使用 LLVM 代码生成器，请重新安装该组件：它的版本必须与编译器相同。完整变更见[发布说明](https://github.com/nabi-lang/nabi/releases/tag/v0.2.17)。
