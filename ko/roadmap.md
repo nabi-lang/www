@@ -32,6 +32,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.18</span><time datetime="2026-12-30">2026-12-30</time><p>연결을 오래 유지하는 서버가 점점 느려지고 메모리를 채우던 문제와 Windows에서 비동기 소켓이 멈추던 문제를 고쳤고, <code>int</code>를 <code>match</code>, <code>for</code>, 상수에서 쓸 수 있습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.18">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.17</span><time datetime="2026-12-29">2026-12-29</time><p><code>nabi run --heap-profile</code>로 프로그램이 메모리를 어디에 쓰는지 볼 수 있고, 테스트가 매개변수를 받으며, 128비트 정수가 생겼고, 큰 힙에서 GC 멈춤이 훨씬 짧아졌습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.17">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>최적화 빌드에서 반복문이 한 번 더 돌 수 있던 버그를 고쳤고, 정렬과 딕셔너리 집계, 문자열 처리, <code>nabi check</code>가 몇 배 빨라졌습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>릴리스 빌드한 WebAssembly 모듈이 최대 18배 작아지고, 작은 프로그램의 컴파일 시간이 4분의 1 줄었습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">릴리스 노트</a></p></div>
