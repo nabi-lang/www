@@ -32,7 +32,7 @@
 ## 已发布
 
 <div class="rm-log">
-<div class="rm-entry"><span class="rm-ver">0.2.18</span><time datetime="2026-12-29">2026-12-29</time><p>Async servers no longer slow down and leak on long connections, a rare hang of async sockets on Windows is gone, and <code>int</code> works in <code>match</code>, <code>for</code> and constants. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.18">发布说明</a></p></div>
+<div class="rm-entry"><span class="rm-ver">0.2.18</span><time datetime="2026-12-30">2026-12-30</time><p>长连接上的服务器不再越来越慢、越占越多内存，Windows 上异步套接字卡住的问题已修复，<code>int</code> 可用于 <code>match</code>、<code>for</code> 和常量。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.18">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.17</span><time datetime="2026-12-29">2026-12-29</time><p><code>nabi run --heap-profile</code> 显示程序的内存用在哪里，测试可以带参数，新增 128 位整数，大堆上的垃圾回收停顿也短了很多。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.17">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>修复了优化构建中循环可能多执行一次的错误；排序、字典计数、文本操作和 <code>nabi check</code> 快了数倍。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>发布构建的 WebAssembly 模块最多缩小到原来的十八分之一，小程序的编译时间减少四分之一。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">发布说明</a></p></div>

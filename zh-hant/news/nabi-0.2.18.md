@@ -1,16 +1,38 @@
 # Nabi 0.2.18
 
-<!-- date: 2026-12-29 -->
+<!-- date: 2026-12-30 -->
 
-<div class="lead-sm">Async servers no longer slow down and leak on long connections, a rare hang of async sockets on Windows is gone, and <code>int</code> works in <code>match</code>, <code>for</code> and constants. 用 <code>nabi toolchain update</code> 升級，或從<a href="../download.html">下載頁</a>重新安裝。</div>
+<div class="lead-sm">長連線上的伺服器不再越來越慢、越占越多記憶體，Windows 上非同步 socket 卡住的問題已修正，<code>int</code> 可用於 <code>match</code>、<code>for</code> 與常數。用 <code>nabi toolchain update</code> 升級，或從<a href="../download.html">下載頁</a>重新安裝。</div>
 
-<!-- A draft from the CHANGELOG: title the post after the version,
-     write the Highlights as prose in this language, then drop this comment. -->
+**如果你在執行伺服器，請升級並重新建置。** 反覆等待通道或帶時限等待的任務，會把每次等待留下的東西一直保留到任務結束。`http` 伺服器的連線正是這樣的任務：同一連線上的請求越多，回應越慢，占用的記憶體也越多。這個問題已經修正。Linux 上的一個小型伺服器在 64 條連線下每秒可處理約 67,000 個請求，先前是 14,000 個，記憶體只用五分之一。
 
-- **Servers: update.** A task that waited on channels or with time limits again and again, such as a kept-alive connection of an `http` server, slowed down and used more memory with every wait. A hello server on Linux answers about five times as many requests per second, in a fifth of the memory (#467)
-- **Windows: update.** An async socket read or write could wait forever for data that had arrived (#470)
-- `match` takes literals and ranges on `int`, `i128` and `u128`; `for i in 0..n`, constants past `i64` and `let i = 0` followed by a use as `int` work too (#468)
-- A macro or derive could mix a name of its template with one of the caller's and give a wrong result without an error (#468)
-- A `#[cfg]` test that can never hold, such as `target_os = "darwin"` or `unix`, is a warning that says what to write (#468)
+**在 Windows 上也請升級。** 即使資料已經到達，socket 的非同步讀寫仍可能永遠等待。不停來回收發資料的程式最容易遇到。
 
-完整變更見[發行說明](https://github.com/nabi-lang/nabi/releases/tag/v0.2.18)。
+**日常程式碼中的 `int`。** `match` 可以對 `int` 以及 `i128`、`u128` 使用字面值與範圍。`for` 可以走訪 `int` 的範圍，常數可以是任意大小，而 `let total = 0;` 在後面當作 `int` 使用時就是 `int`。
+
+```nabi
+fn size(n: int) -> str {
+    match n {
+        ..0 => "negative",
+        0..=9 => "one digit",
+        10.. => "more",
+    }
+}
+
+const HUGE: int = 1 << 100;
+
+fn main() {
+    let total = 0;
+    for i in 0..HUGE {
+        if i == 5 { break; }
+        total += i;
+    }
+    println(f"{size(-3)}, {size(7)}, {size(HUGE)}, {total}");
+}
+```
+
+**巨集。** 巨集或 derive 內部的名稱可能與使用它的程式碼中的名稱混在一起，結果出錯卻沒有任何錯誤訊息。如果你撰寫含有閉包的巨集，請重新建置。
+
+**名稱寫錯的 `#[cfg]`。** `#[cfg(target_os = "darwin")]` 與 `#[cfg(unix)]` 過去會悄悄地為假。現在它們會給出警告，並說明應該怎麼寫。
+
+有一處改動可能使原有程式碼無法編譯：`impl` 中沒有寫 `pub` 的常數，不能再從其他模組讀取。完整變更見[發行說明](https://github.com/nabi-lang/nabi/releases/tag/v0.2.18)。
