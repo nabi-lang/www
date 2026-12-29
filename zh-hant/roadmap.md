@@ -32,6 +32,7 @@
 ## 已發布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.17</span><time datetime="2026-12-29">2026-12-29</time><p><code>nabi run --heap-profile</code> 顯示程式的記憶體用在哪裡，測試可以帶參數，新增 128 位元整數，大型堆積上的垃圾回收暫停也短了很多。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.17">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>修正了最佳化建置中迴圈可能多執行一次的錯誤；排序、字典計數、文字操作與 <code>nabi check</code> 快了數倍。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>發行建置的 WebAssembly 模組最多縮小到原來的十八分之一，小程式的編譯時間減少四分之一。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.14</span><time datetime="2026-12-27">2026-12-27</time><p>Intel Mac 現在是受支援的建置目標，非同步 WASI 程式在關閉 socket 後不再停住。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.14">發行說明</a></p></div>

@@ -32,6 +32,7 @@
 ## 已发布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.17</span><time datetime="2026-12-29">2026-12-29</time><p><code>nabi run --heap-profile</code> 显示程序的内存用在哪里，测试可以带参数，新增 128 位整数，大堆上的垃圾回收停顿也短了很多。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.17">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>修复了优化构建中循环可能多执行一次的错误；排序、字典计数、文本操作和 <code>nabi check</code> 快了数倍。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>发布构建的 WebAssembly 模块最多缩小到原来的十八分之一，小程序的编译时间减少四分之一。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">发布说明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.14</span><time datetime="2026-12-27">2026-12-27</time><p>Intel Mac 现在是受支持的构建目标，异步 WASI 程序在关闭套接字后不再挂起。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.14">发布说明</a></p></div>
