@@ -32,6 +32,7 @@
 ## Shipped
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.18</span><time datetime="2026-12-29">2026-12-29</time><p>Async servers no longer slow down and leak on long connections, a rare hang of async sockets on Windows is gone, and <code>int</code> works in <code>match</code>, <code>for</code> and constants. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.18">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.17</span><time datetime="2026-12-29">2026-12-29</time><p>Garbage collection pauses on large heaps are several times shorter, a heap profiler shows what uses memory, tests can take generated inputs, and 128-bit integers are in. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.17">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>A loop that could run once too often in an optimized build is fixed, and sorting, dict counting, text operations and <code>nabi check</code> are several times faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">Release notes</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.15</span><time datetime="2026-12-27">2026-12-27</time><p>Release WebAssembly modules are up to 18 times smaller, and small programs compile a quarter faster. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.15">Release notes</a></p></div>
