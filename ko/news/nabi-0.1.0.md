@@ -32,16 +32,16 @@ nabi run
 
 toolchain은 호스트 8곳에서 돌아가며, 호스트마다 릴리스 압축 파일이 하나씩 있습니다.
 
-| 호스트 | triple |
-|------|--------|
-| macOS, Apple 실리콘 | `aarch64-apple-darwin` |
-| Windows 11, x64 | `x86_64-pc-windows-msvc` |
-| Windows 11, arm64 | `aarch64-pc-windows-msvc` |
-| Linux x64, glibc 2.34 이상 | `x86_64-unknown-linux-gnu` |
-| Linux arm64, glibc 2.34 이상 | `aarch64-unknown-linux-gnu` |
-| Linux x64, 정적(musl) | `x86_64-unknown-linux-musl` |
-| Linux arm64, 정적(musl) | `aarch64-unknown-linux-musl` |
-| FreeBSD 14 이상, x64 | `x86_64-unknown-freebsd` |
+| 호스트                       | triple                       |
+| ---------------------------- | ---------------------------- |
+| macOS, Apple 실리콘          | `aarch64-apple-darwin`       |
+| Windows 11, x64              | `x86_64-pc-windows-msvc`     |
+| Windows 11, arm64            | `aarch64-pc-windows-msvc`    |
+| Linux x64, glibc 2.34 이상   | `x86_64-unknown-linux-gnu`   |
+| Linux arm64, glibc 2.34 이상 | `aarch64-unknown-linux-gnu`  |
+| Linux x64, 정적(musl)        | `x86_64-unknown-linux-musl`  |
+| Linux arm64, 정적(musl)      | `aarch64-unknown-linux-musl` |
+| FreeBSD 14 이상, x64         | `x86_64-unknown-freebsd`     |
 
 지원 대상은 17개입니다. 호스트 8곳에 더해 `i686-unknown-linux-gnu`, `i686-pc-windows-msvc`, `armv7-unknown-linux-gnueabihf`, `armv7-unknown-linux-musleabihf`, `wasm32-unknown-unknown`(브라우저), `wasm32-wasip2`, `wasm32-wasip1-threads`, `x86_64-linux-android`(에뮬레이터에서 테스트), `aarch64-apple-ios-sim`(iOS 시뮬레이터)입니다. 대상은 실제 환경에서 테스트를 통과해야 지원 대상이 됩니다. 압축 파일마다 모든 지원 대상의 런타임이 들어 있어서 `nabi build --target <triple>`로 어느 호스트에서든 교차 컴파일합니다. Apple 대상은 macOS에서만 빌드되고, Android 대상에는 NDK가 필요합니다.
 

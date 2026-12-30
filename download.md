@@ -115,36 +115,36 @@ The binaries are not code-signed yet (no macOS notarization, no Windows Authenti
 
 A target is Supported once its tests pass in a real environment for it; Supported (qemu) ones pass under qemu and have not run on real hardware yet. Hosts run the toolchain and have a release archive; build targets are what `nabi build --target <triple>` compiles for.
 
-| Host | Triple | Tier |
-|------|--------|------|
-| macOS, Apple silicon | `aarch64-apple-darwin` | Supported |
-| Windows 11, x64 | `x86_64-pc-windows-msvc` | Supported |
-| Windows 11, arm64 | `aarch64-pc-windows-msvc` | Supported |
-| Linux x64, glibc 2.34+ | `x86_64-unknown-linux-gnu` | Supported |
-| Linux arm64, glibc 2.34+ | `aarch64-unknown-linux-gnu` | Supported |
-| Linux x64, static (musl) | `x86_64-unknown-linux-musl` | Supported |
+| Host                       | Triple                       | Tier      |
+| -------------------------- | ---------------------------- | --------- |
+| macOS, Apple silicon       | `aarch64-apple-darwin`       | Supported |
+| Windows 11, x64            | `x86_64-pc-windows-msvc`     | Supported |
+| Windows 11, arm64          | `aarch64-pc-windows-msvc`    | Supported |
+| Linux x64, glibc 2.34+     | `x86_64-unknown-linux-gnu`   | Supported |
+| Linux arm64, glibc 2.34+   | `aarch64-unknown-linux-gnu`  | Supported |
+| Linux x64, static (musl)   | `x86_64-unknown-linux-musl`  | Supported |
 | Linux arm64, static (musl) | `aarch64-unknown-linux-musl` | Supported |
-| FreeBSD 14+, x64 | `x86_64-unknown-freebsd` | Supported |
+| FreeBSD 14+, x64           | `x86_64-unknown-freebsd`     | Supported |
 
-| Build target | Triple | Tier |
-|--------------|--------|------|
-| The eight hosts above | | Supported |
-| macOS, Intel, 10.12+ | `x86_64-apple-darwin` | Supported |
-| Linux x86, 32-bit | `i686-unknown-linux-gnu` | Supported |
-| Windows x86, 32-bit | `i686-pc-windows-msvc` | Supported |
-| Linux ARMv7, hard float | `armv7-unknown-linux-gnueabihf` | Supported |
-| Linux ARMv7, hard float, static | `armv7-unknown-linux-musleabihf` | Supported |
-| WebAssembly, browser | `wasm32-unknown-unknown` | Supported |
-| WebAssembly, WASI preview 2 | `wasm32-wasip2` | Supported |
-| WebAssembly, WASI preview 1 with threads | `wasm32-wasip1-threads` | Supported |
-| Android arm64 devices, API 29+ | `aarch64-linux-android` | Supported |
-| Android x86-64 (emulator), API 29+ | `x86_64-linux-android` | Supported |
-| iPhone and iPad, iOS 13.4+ | `aarch64-apple-ios` | Supported |
-| iOS simulator, Apple silicon | `aarch64-apple-ios-sim` | Supported |
-| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | Supported |
-| Linux IBM Power, little-endian | `powerpc64le-unknown-linux-gnu` | Supported (qemu) |
-| Linux IBM Z | `s390x-unknown-linux-gnu` | Supported (qemu) |
-| Embedded RISC-V 32, no OS | `riscv32imac-unknown-none-elf` | In progress |
+| Build target                             | Triple                           | Tier             |
+| ---------------------------------------- | -------------------------------- | ---------------- |
+| The eight hosts above                    |                                  | Supported        |
+| macOS, Intel, 10.12+                     | `x86_64-apple-darwin`            | Supported        |
+| Linux x86, 32-bit                        | `i686-unknown-linux-gnu`         | Supported        |
+| Windows x86, 32-bit                      | `i686-pc-windows-msvc`           | Supported        |
+| Linux ARMv7, hard float                  | `armv7-unknown-linux-gnueabihf`  | Supported        |
+| Linux ARMv7, hard float, static          | `armv7-unknown-linux-musleabihf` | Supported        |
+| WebAssembly, browser                     | `wasm32-unknown-unknown`         | Supported        |
+| WebAssembly, WASI preview 2              | `wasm32-wasip2`                  | Supported        |
+| WebAssembly, WASI preview 1 with threads | `wasm32-wasip1-threads`          | Supported        |
+| Android arm64 devices, API 29+           | `aarch64-linux-android`          | Supported        |
+| Android x86-64 (emulator), API 29+       | `x86_64-linux-android`           | Supported        |
+| iPhone and iPad, iOS 13.4+               | `aarch64-apple-ios`              | Supported        |
+| iOS simulator, Apple silicon             | `aarch64-apple-ios-sim`          | Supported        |
+| Linux RISC-V 64                          | `riscv64gc-unknown-linux-gnu`    | Supported        |
+| Linux IBM Power, little-endian           | `powerpc64le-unknown-linux-gnu`  | Supported (qemu) |
+| Linux IBM Z                              | `s390x-unknown-linux-gnu`        | Supported (qemu) |
+| Embedded RISC-V 32, no OS                | `riscv32imac-unknown-none-elf`   | In progress      |
 
 The Supported (qemu) targets work with `--target` and every archive carries their runtimes; a build for one prints a note that it is tested under qemu only. The target in progress has run only under emulation; `--target` refuses it. The [roadmap](roadmap.html) has it for the 0.2 series.
 
