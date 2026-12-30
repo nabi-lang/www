@@ -32,16 +32,16 @@ nabi run
 
 工具鏈可在 8 個主機上執行，每個主機一個發行壓縮檔：
 
-| 主機 | triple |
-|------|--------|
-| macOS，Apple 晶片 | `aarch64-apple-darwin` |
-| Windows 11，x64 | `x86_64-pc-windows-msvc` |
-| Windows 11，arm64 | `aarch64-pc-windows-msvc` |
-| Linux x64，glibc 2.34+ | `x86_64-unknown-linux-gnu` |
-| Linux arm64，glibc 2.34+ | `aarch64-unknown-linux-gnu` |
-| Linux x64，靜態（musl） | `x86_64-unknown-linux-musl` |
+| 主機                      | triple                       |
+| ------------------------- | ---------------------------- |
+| macOS，Apple 晶片         | `aarch64-apple-darwin`       |
+| Windows 11，x64           | `x86_64-pc-windows-msvc`     |
+| Windows 11，arm64         | `aarch64-pc-windows-msvc`    |
+| Linux x64，glibc 2.34+    | `x86_64-unknown-linux-gnu`   |
+| Linux arm64，glibc 2.34+  | `aarch64-unknown-linux-gnu`  |
+| Linux x64，靜態（musl）   | `x86_64-unknown-linux-musl`  |
 | Linux arm64，靜態（musl） | `aarch64-unknown-linux-musl` |
-| FreeBSD 14+，x64 | `x86_64-unknown-freebsd` |
+| FreeBSD 14+，x64          | `x86_64-unknown-freebsd`     |
 
 它能為 17 個已支援目標建置：這 8 個主機，再加上 `i686-unknown-linux-gnu`、`i686-pc-windows-msvc`、`armv7-unknown-linux-gnueabihf`、`armv7-unknown-linux-musleabihf`、`wasm32-unknown-unknown`（瀏覽器）、`wasm32-wasip2`、`wasm32-wasip1-threads`、`x86_64-linux-android`（在模擬器上測試）與 `aarch64-apple-ios-sim`（iOS 模擬器）。目標在其真實環境中通過測試後即為已支援。每個壓縮檔都帶有所有已支援目標的執行環境，因此 `nabi build --target <triple>` 能在任何主機上交叉編譯；Apple 目標只能在 macOS 上建置，Android 目標需要 NDK。
 

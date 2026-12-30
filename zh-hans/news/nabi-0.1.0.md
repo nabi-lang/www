@@ -32,16 +32,16 @@ nabi run
 
 工具链在 8 个主机上运行，每个主机一个发布压缩包：
 
-| 主机 | triple |
-|------|--------|
-| macOS，Apple 芯片 | `aarch64-apple-darwin` |
-| Windows 11，x64 | `x86_64-pc-windows-msvc` |
-| Windows 11，arm64 | `aarch64-pc-windows-msvc` |
-| Linux x64，glibc 2.34+ | `x86_64-unknown-linux-gnu` |
-| Linux arm64，glibc 2.34+ | `aarch64-unknown-linux-gnu` |
-| Linux x64，静态（musl） | `x86_64-unknown-linux-musl` |
+| 主机                      | triple                       |
+| ------------------------- | ---------------------------- |
+| macOS，Apple 芯片         | `aarch64-apple-darwin`       |
+| Windows 11，x64           | `x86_64-pc-windows-msvc`     |
+| Windows 11，arm64         | `aarch64-pc-windows-msvc`    |
+| Linux x64，glibc 2.34+    | `x86_64-unknown-linux-gnu`   |
+| Linux arm64，glibc 2.34+  | `aarch64-unknown-linux-gnu`  |
+| Linux x64，静态（musl）   | `x86_64-unknown-linux-musl`  |
 | Linux arm64，静态（musl） | `aarch64-unknown-linux-musl` |
-| FreeBSD 14+，x64 | `x86_64-unknown-freebsd` |
+| FreeBSD 14+，x64          | `x86_64-unknown-freebsd`     |
 
 它可以为 17 个已支持目标构建：这 8 个主机，加上 `i686-unknown-linux-gnu`、`i686-pc-windows-msvc`、`armv7-unknown-linux-gnueabihf`、`armv7-unknown-linux-musleabihf`、`wasm32-unknown-unknown`（浏览器）、`wasm32-wasip2`、`wasm32-wasip1-threads`、`x86_64-linux-android`（在模拟器上测试）和 `aarch64-apple-ios-sim`（iOS 模拟器）。一个目标在其真实环境中通过测试后即为已支持。每个压缩包都带有所有已支持目标的运行时，因此 `nabi build --target <triple>` 可以在任何主机上交叉编译；Apple 目标只能在 macOS 上构建，Android 目标需要 NDK。
 

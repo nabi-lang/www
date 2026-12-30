@@ -28,14 +28,14 @@ The mark is a butterfly of folded triangles, in four pinks: `#93356A`, `#C9518A`
 
 SVG for print and the web, PNG where an image is needed.
 
-| File | SVG | PNG |
-|------|-----|-----|
-| The mark | [nabi-mark.svg](brand/nabi-mark.svg) | [512 x 512](brand/nabi-mark-512.png) |
-| App icon, light | | [512 x 512](brand/nabi-icon-512-light.png) |
-| App icon, dark | | [512 x 512](brand/nabi-icon-512-dark.png) |
+| File                                    | SVG                                                          | PNG                                           |
+| --------------------------------------- | ------------------------------------------------------------ | --------------------------------------------- |
+| The mark                                | [nabi-mark.svg](brand/nabi-mark.svg)                         | [512 x 512](brand/nabi-mark-512.png)          |
+| App icon, light                         |                                                              | [512 x 512](brand/nabi-icon-512-light.png)    |
+| App icon, dark                          |                                                              | [512 x 512](brand/nabi-icon-512-dark.png)     |
 | Wordmark, horizontal, for light grounds | [nabi-horizontal-light.svg](brand/nabi-horizontal-light.svg) | [1138 x 512](brand/nabi-horizontal-light.png) |
-| Wordmark, horizontal, for dark grounds | [nabi-horizontal-dark.svg](brand/nabi-horizontal-dark.svg) | [1138 x 512](brand/nabi-horizontal-dark.png) |
-| Wordmark, vertical, for light grounds | [nabi-vertical-light.svg](brand/nabi-vertical-light.svg) | [576 x 1024](brand/nabi-vertical-light.png) |
-| Wordmark, vertical, for dark grounds | [nabi-vertical-dark.svg](brand/nabi-vertical-dark.svg) | [576 x 1024](brand/nabi-vertical-dark.png) |
+| Wordmark, horizontal, for dark grounds  | [nabi-horizontal-dark.svg](brand/nabi-horizontal-dark.svg)   | [1138 x 512](brand/nabi-horizontal-dark.png)  |
+| Wordmark, vertical, for light grounds   | [nabi-vertical-light.svg](brand/nabi-vertical-light.svg)     | [576 x 1024](brand/nabi-vertical-light.png)   |
+| Wordmark, vertical, for dark grounds    | [nabi-vertical-dark.svg](brand/nabi-vertical-dark.svg)       | [576 x 1024](brand/nabi-vertical-dark.png)    |
 
 The sources of every mark, with the icons for each platform, are in the toolchain repository's [assets/](https://github.com/nabi-lang/nabi/tree/main/assets).

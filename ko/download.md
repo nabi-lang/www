@@ -115,36 +115,36 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 
 대상은 실제 환경에서 테스트를 통과해야 지원 대상이 됩니다. 지원 (qemu) 대상은 qemu에서 테스트를 통과했고, 아직 실제 하드웨어에서는 돌려 보지 않았습니다. 호스트는 toolchain이 돌아가는 곳으로, 릴리스 압축 파일이 있습니다. 빌드 대상은 `nabi build --target <triple>`이 컴파일하는 대상입니다.
 
-| 호스트 | triple | 단계 |
-|------|--------|------|
-| macOS, Apple 실리콘 | `aarch64-apple-darwin` | 지원 |
-| Windows 11, x64 | `x86_64-pc-windows-msvc` | 지원 |
-| Windows 11, arm64 | `aarch64-pc-windows-msvc` | 지원 |
-| Linux x64, glibc 2.34 이상 | `x86_64-unknown-linux-gnu` | 지원 |
-| Linux arm64, glibc 2.34 이상 | `aarch64-unknown-linux-gnu` | 지원 |
-| Linux x64, 정적(musl) | `x86_64-unknown-linux-musl` | 지원 |
-| Linux arm64, 정적(musl) | `aarch64-unknown-linux-musl` | 지원 |
-| FreeBSD 14 이상, x64 | `x86_64-unknown-freebsd` | 지원 |
+| 호스트                       | triple                       | 단계 |
+| ---------------------------- | ---------------------------- | ---- |
+| macOS, Apple 실리콘          | `aarch64-apple-darwin`       | 지원 |
+| Windows 11, x64              | `x86_64-pc-windows-msvc`     | 지원 |
+| Windows 11, arm64            | `aarch64-pc-windows-msvc`    | 지원 |
+| Linux x64, glibc 2.34 이상   | `x86_64-unknown-linux-gnu`   | 지원 |
+| Linux arm64, glibc 2.34 이상 | `aarch64-unknown-linux-gnu`  | 지원 |
+| Linux x64, 정적(musl)        | `x86_64-unknown-linux-musl`  | 지원 |
+| Linux arm64, 정적(musl)      | `aarch64-unknown-linux-musl` | 지원 |
+| FreeBSD 14 이상, x64         | `x86_64-unknown-freebsd`     | 지원 |
 
-| 빌드 대상 | triple | 단계 |
-|--------------|--------|------|
-| 위의 호스트 8곳 | | 지원 |
-| macOS, Intel, 10.12 이상 | `x86_64-apple-darwin` | 지원 |
-| Linux x86, 32비트 | `i686-unknown-linux-gnu` | 지원 |
-| Windows x86, 32비트 | `i686-pc-windows-msvc` | 지원 |
-| Linux ARMv7, 하드 플로트 | `armv7-unknown-linux-gnueabihf` | 지원 |
-| Linux ARMv7, 하드 플로트, 정적 | `armv7-unknown-linux-musleabihf` | 지원 |
-| WebAssembly, 브라우저 | `wasm32-unknown-unknown` | 지원 |
-| WebAssembly, WASI preview 2 | `wasm32-wasip2` | 지원 |
-| WebAssembly, 스레드가 있는 WASI preview 1 | `wasm32-wasip1-threads` | 지원 |
-| Android arm64 기기, API 29 이상 | `aarch64-linux-android` | 지원 |
-| Android x86-64(에뮬레이터), API 29 이상 | `x86_64-linux-android` | 지원 |
-| iPhone과 iPad, iOS 13.4 이상 | `aarch64-apple-ios` | 지원 |
-| iOS 시뮬레이터, Apple 실리콘 | `aarch64-apple-ios-sim` | 지원 |
-| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 지원 |
-| Linux IBM Power, 리틀 엔디언 | `powerpc64le-unknown-linux-gnu` | 지원 (qemu) |
-| Linux IBM Z | `s390x-unknown-linux-gnu` | 지원 (qemu) |
-| 임베디드 RISC-V 32, OS 없음 | `riscv32imac-unknown-none-elf` | 진행 중 |
+| 빌드 대상                                 | triple                           | 단계        |
+| ----------------------------------------- | -------------------------------- | ----------- |
+| 위의 호스트 8곳                           |                                  | 지원        |
+| macOS, Intel, 10.12 이상                  | `x86_64-apple-darwin`            | 지원        |
+| Linux x86, 32비트                         | `i686-unknown-linux-gnu`         | 지원        |
+| Windows x86, 32비트                       | `i686-pc-windows-msvc`           | 지원        |
+| Linux ARMv7, 하드 플로트                  | `armv7-unknown-linux-gnueabihf`  | 지원        |
+| Linux ARMv7, 하드 플로트, 정적            | `armv7-unknown-linux-musleabihf` | 지원        |
+| WebAssembly, 브라우저                     | `wasm32-unknown-unknown`         | 지원        |
+| WebAssembly, WASI preview 2               | `wasm32-wasip2`                  | 지원        |
+| WebAssembly, 스레드가 있는 WASI preview 1 | `wasm32-wasip1-threads`          | 지원        |
+| Android arm64 기기, API 29 이상           | `aarch64-linux-android`          | 지원        |
+| Android x86-64(에뮬레이터), API 29 이상   | `x86_64-linux-android`           | 지원        |
+| iPhone과 iPad, iOS 13.4 이상              | `aarch64-apple-ios`              | 지원        |
+| iOS 시뮬레이터, Apple 실리콘              | `aarch64-apple-ios-sim`          | 지원        |
+| Linux RISC-V 64                           | `riscv64gc-unknown-linux-gnu`    | 지원        |
+| Linux IBM Power, 리틀 엔디언              | `powerpc64le-unknown-linux-gnu`  | 지원 (qemu) |
+| Linux IBM Z                               | `s390x-unknown-linux-gnu`        | 지원 (qemu) |
+| 임베디드 RISC-V 32, OS 없음               | `riscv32imac-unknown-none-elf`   | 진행 중     |
 
 지원 (qemu) 대상은 `--target`으로 바로 쓸 수 있고 모든 압축 파일에 런타임이 들어 있습니다. 이 대상으로 빌드하면 qemu에서만 테스트했다는 안내가 나옵니다. 진행 중인 대상은 에뮬레이션에서만 돌려 봤고, `--target`은 이 대상을 받지 않습니다. [로드맵](roadmap.html)에서 0.2 계열로 잡혀 있습니다.
 

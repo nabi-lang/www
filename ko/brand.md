@@ -28,14 +28,14 @@
 
 인쇄와 웹에는 SVG를, 이미지가 필요한 곳에는 PNG를 씁니다.
 
-| 파일 | SVG | PNG |
-|------|-----|-----|
-| 마크 | [nabi-mark.svg](../brand/nabi-mark.svg) | [512 x 512](../brand/nabi-mark-512.png) |
-| 앱 아이콘, 밝은 바탕 | | [512 x 512](../brand/nabi-icon-512-light.png) |
-| 앱 아이콘, 어두운 바탕 | | [512 x 512](../brand/nabi-icon-512-dark.png) |
-| 가로 워드마크, 밝은 바탕용 | [nabi-horizontal-light.svg](../brand/nabi-horizontal-light.svg) | [1138 x 512](../brand/nabi-horizontal-light.png) |
-| 가로 워드마크, 어두운 바탕용 | [nabi-horizontal-dark.svg](../brand/nabi-horizontal-dark.svg) | [1138 x 512](../brand/nabi-horizontal-dark.png) |
-| 세로 워드마크, 밝은 바탕용 | [nabi-vertical-light.svg](../brand/nabi-vertical-light.svg) | [576 x 1024](../brand/nabi-vertical-light.png) |
-| 세로 워드마크, 어두운 바탕용 | [nabi-vertical-dark.svg](../brand/nabi-vertical-dark.svg) | [576 x 1024](../brand/nabi-vertical-dark.png) |
+| 파일                         | SVG                                                             | PNG                                              |
+| ---------------------------- | --------------------------------------------------------------- | ------------------------------------------------ |
+| 마크                         | [nabi-mark.svg](../brand/nabi-mark.svg)                         | [512 x 512](../brand/nabi-mark-512.png)          |
+| 앱 아이콘, 밝은 바탕         |                                                                 | [512 x 512](../brand/nabi-icon-512-light.png)    |
+| 앱 아이콘, 어두운 바탕       |                                                                 | [512 x 512](../brand/nabi-icon-512-dark.png)     |
+| 가로 워드마크, 밝은 바탕용   | [nabi-horizontal-light.svg](../brand/nabi-horizontal-light.svg) | [1138 x 512](../brand/nabi-horizontal-light.png) |
+| 가로 워드마크, 어두운 바탕용 | [nabi-horizontal-dark.svg](../brand/nabi-horizontal-dark.svg)   | [1138 x 512](../brand/nabi-horizontal-dark.png)  |
+| 세로 워드마크, 밝은 바탕용   | [nabi-vertical-light.svg](../brand/nabi-vertical-light.svg)     | [576 x 1024](../brand/nabi-vertical-light.png)   |
+| 세로 워드마크, 어두운 바탕용 | [nabi-vertical-dark.svg](../brand/nabi-vertical-dark.svg)       | [576 x 1024](../brand/nabi-vertical-dark.png)    |
 
 플랫폼별 아이콘을 포함한 모든 마크의 원본은 toolchain 저장소의 [assets/](https://github.com/nabi-lang/nabi/tree/main/assets)에 있습니다.

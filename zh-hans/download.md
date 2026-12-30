@@ -132,36 +132,36 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 
 一个目标在其真实环境中通过测试后即为“已支持”；“已支持（qemu）”的目标在 qemu 下通过测试，尚未在真实硬件上运行过。主机是运行工具链的平台，每个主机都有发布压缩包；构建目标是 `nabi build --target <triple>` 编译的目标平台。
 
-| 主机 | triple | 级别 |
-|------|--------|------|
-| macOS，Apple 芯片 | `aarch64-apple-darwin` | 已支持 |
-| Windows 11，x64 | `x86_64-pc-windows-msvc` | 已支持 |
-| Windows 11，arm64 | `aarch64-pc-windows-msvc` | 已支持 |
-| Linux x64，glibc 2.34+ | `x86_64-unknown-linux-gnu` | 已支持 |
-| Linux arm64，glibc 2.34+ | `aarch64-unknown-linux-gnu` | 已支持 |
-| Linux x64，静态（musl） | `x86_64-unknown-linux-musl` | 已支持 |
+| 主机                      | triple                       | 级别   |
+| ------------------------- | ---------------------------- | ------ |
+| macOS，Apple 芯片         | `aarch64-apple-darwin`       | 已支持 |
+| Windows 11，x64           | `x86_64-pc-windows-msvc`     | 已支持 |
+| Windows 11，arm64         | `aarch64-pc-windows-msvc`    | 已支持 |
+| Linux x64，glibc 2.34+    | `x86_64-unknown-linux-gnu`   | 已支持 |
+| Linux arm64，glibc 2.34+  | `aarch64-unknown-linux-gnu`  | 已支持 |
+| Linux x64，静态（musl）   | `x86_64-unknown-linux-musl`  | 已支持 |
 | Linux arm64，静态（musl） | `aarch64-unknown-linux-musl` | 已支持 |
-| FreeBSD 14+，x64 | `x86_64-unknown-freebsd` | 已支持 |
+| FreeBSD 14+，x64          | `x86_64-unknown-freebsd`     | 已支持 |
 
-| 构建目标 | triple | 级别 |
-|--------------|--------|------|
-| 上述 8 个主机 | | 已支持 |
-| macOS，Intel，10.12+ | `x86_64-apple-darwin` | 已支持 |
-| Linux x86，32 位 | `i686-unknown-linux-gnu` | 已支持 |
-| Windows x86，32 位 | `i686-pc-windows-msvc` | 已支持 |
-| Linux ARMv7，硬浮点 | `armv7-unknown-linux-gnueabihf` | 已支持 |
-| Linux ARMv7，硬浮点，静态 | `armv7-unknown-linux-musleabihf` | 已支持 |
-| WebAssembly，浏览器 | `wasm32-unknown-unknown` | 已支持 |
-| WebAssembly，WASI preview 2 | `wasm32-wasip2` | 已支持 |
-| WebAssembly，带线程的 WASI preview 1 | `wasm32-wasip1-threads` | 已支持 |
-| Android arm64 设备，API 29+ | `aarch64-linux-android` | 已支持 |
-| Android x86-64（模拟器），API 29+ | `x86_64-linux-android` | 已支持 |
-| iPhone 和 iPad，iOS 13.4+ | `aarch64-apple-ios` | 已支持 |
-| iOS 模拟器，Apple 芯片 | `aarch64-apple-ios-sim` | 已支持 |
-| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 已支持 |
-| Linux IBM Power，小端 | `powerpc64le-unknown-linux-gnu` | 已支持（qemu） |
-| Linux IBM Z | `s390x-unknown-linux-gnu` | 已支持（qemu） |
-| 嵌入式 RISC-V 32，无操作系统 | `riscv32imac-unknown-none-elf` | 进行中 |
+| 构建目标                             | triple                           | 级别           |
+| ------------------------------------ | -------------------------------- | -------------- |
+| 上述 8 个主机                        |                                  | 已支持         |
+| macOS，Intel，10.12+                 | `x86_64-apple-darwin`            | 已支持         |
+| Linux x86，32 位                     | `i686-unknown-linux-gnu`         | 已支持         |
+| Windows x86，32 位                   | `i686-pc-windows-msvc`           | 已支持         |
+| Linux ARMv7，硬浮点                  | `armv7-unknown-linux-gnueabihf`  | 已支持         |
+| Linux ARMv7，硬浮点，静态            | `armv7-unknown-linux-musleabihf` | 已支持         |
+| WebAssembly，浏览器                  | `wasm32-unknown-unknown`         | 已支持         |
+| WebAssembly，WASI preview 2          | `wasm32-wasip2`                  | 已支持         |
+| WebAssembly，带线程的 WASI preview 1 | `wasm32-wasip1-threads`          | 已支持         |
+| Android arm64 设备，API 29+          | `aarch64-linux-android`          | 已支持         |
+| Android x86-64（模拟器），API 29+    | `x86_64-linux-android`           | 已支持         |
+| iPhone 和 iPad，iOS 13.4+            | `aarch64-apple-ios`              | 已支持         |
+| iOS 模拟器，Apple 芯片               | `aarch64-apple-ios-sim`          | 已支持         |
+| Linux RISC-V 64                      | `riscv64gc-unknown-linux-gnu`    | 已支持         |
+| Linux IBM Power，小端                | `powerpc64le-unknown-linux-gnu`  | 已支持（qemu） |
+| Linux IBM Z                          | `s390x-unknown-linux-gnu`        | 已支持（qemu） |
+| 嵌入式 RISC-V 32，无操作系统         | `riscv32imac-unknown-none-elf`   | 进行中         |
 
 “已支持（qemu）”的目标可直接用于 `--target`，每个压缩包都带有它们的运行时；为它们构建时会提示只在 qemu 下测试过。进行中的目标只在模拟环境中运行过；`--target` 会拒绝它。[路线图](roadmap.html)把它排在 0.2 系列。
 

@@ -28,14 +28,14 @@
 
 SVG 用於印刷與網頁，需要點陣圖的地方用 PNG。
 
-| 檔案 | SVG | PNG |
-|------|-----|-----|
-| 標誌 | [nabi-mark.svg](../brand/nabi-mark.svg) | [512 x 512](../brand/nabi-mark-512.png) |
-| 應用程式圖示，淺色 | | [512 x 512](../brand/nabi-icon-512-light.png) |
-| 應用程式圖示，深色 | | [512 x 512](../brand/nabi-icon-512-dark.png) |
+| 檔案                       | SVG                                                             | PNG                                              |
+| -------------------------- | --------------------------------------------------------------- | ------------------------------------------------ |
+| 標誌                       | [nabi-mark.svg](../brand/nabi-mark.svg)                         | [512 x 512](../brand/nabi-mark-512.png)          |
+| 應用程式圖示，淺色         |                                                                 | [512 x 512](../brand/nabi-icon-512-light.png)    |
+| 應用程式圖示，深色         |                                                                 | [512 x 512](../brand/nabi-icon-512-dark.png)     |
 | 橫式文字標誌，用於淺色背景 | [nabi-horizontal-light.svg](../brand/nabi-horizontal-light.svg) | [1138 x 512](../brand/nabi-horizontal-light.png) |
-| 橫式文字標誌，用於深色背景 | [nabi-horizontal-dark.svg](../brand/nabi-horizontal-dark.svg) | [1138 x 512](../brand/nabi-horizontal-dark.png) |
-| 直式文字標誌，用於淺色背景 | [nabi-vertical-light.svg](../brand/nabi-vertical-light.svg) | [576 x 1024](../brand/nabi-vertical-light.png) |
-| 直式文字標誌，用於深色背景 | [nabi-vertical-dark.svg](../brand/nabi-vertical-dark.svg) | [576 x 1024](../brand/nabi-vertical-dark.png) |
+| 橫式文字標誌，用於深色背景 | [nabi-horizontal-dark.svg](../brand/nabi-horizontal-dark.svg)   | [1138 x 512](../brand/nabi-horizontal-dark.png)  |
+| 直式文字標誌，用於淺色背景 | [nabi-vertical-light.svg](../brand/nabi-vertical-light.svg)     | [576 x 1024](../brand/nabi-vertical-light.png)   |
+| 直式文字標誌，用於深色背景 | [nabi-vertical-dark.svg](../brand/nabi-vertical-dark.svg)       | [576 x 1024](../brand/nabi-vertical-dark.png)    |
 
 所有標誌的原始檔以及各平台的圖示，都在工具鏈儲存庫的 [assets/](https://github.com/nabi-lang/nabi/tree/main/assets) 中。

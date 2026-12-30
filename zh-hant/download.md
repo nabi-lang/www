@@ -132,36 +132,36 @@ gh attestation verify nabi-{release}-aarch64-apple-darwin.tar.xz --repo nabi-lan
 
 目標在其真實環境中通過測試後即為「已支援」；「已支援（qemu）」的目標在 qemu 下通過測試，尚未在實體硬體上執行過。主機是執行工具鏈的平台，提供發行壓縮檔；建置目標是 `nabi build --target <triple>` 編譯的目標平台。
 
-| 主機 | triple | 層級 |
-|------|--------|------|
-| macOS，Apple 晶片 | `aarch64-apple-darwin` | 已支援 |
-| Windows 11，x64 | `x86_64-pc-windows-msvc` | 已支援 |
-| Windows 11，arm64 | `aarch64-pc-windows-msvc` | 已支援 |
-| Linux x64，glibc 2.34+ | `x86_64-unknown-linux-gnu` | 已支援 |
-| Linux arm64，glibc 2.34+ | `aarch64-unknown-linux-gnu` | 已支援 |
-| Linux x64，靜態（musl） | `x86_64-unknown-linux-musl` | 已支援 |
+| 主機                      | triple                       | 層級   |
+| ------------------------- | ---------------------------- | ------ |
+| macOS，Apple 晶片         | `aarch64-apple-darwin`       | 已支援 |
+| Windows 11，x64           | `x86_64-pc-windows-msvc`     | 已支援 |
+| Windows 11，arm64         | `aarch64-pc-windows-msvc`    | 已支援 |
+| Linux x64，glibc 2.34+    | `x86_64-unknown-linux-gnu`   | 已支援 |
+| Linux arm64，glibc 2.34+  | `aarch64-unknown-linux-gnu`  | 已支援 |
+| Linux x64，靜態（musl）   | `x86_64-unknown-linux-musl`  | 已支援 |
 | Linux arm64，靜態（musl） | `aarch64-unknown-linux-musl` | 已支援 |
-| FreeBSD 14+，x64 | `x86_64-unknown-freebsd` | 已支援 |
+| FreeBSD 14+，x64          | `x86_64-unknown-freebsd`     | 已支援 |
 
-| 建置目標 | triple | 層級 |
-|--------------|--------|------|
-| 上述 8 個主機 | | 已支援 |
-| macOS，Intel，10.12+ | `x86_64-apple-darwin` | 已支援 |
-| Linux x86，32 位元 | `i686-unknown-linux-gnu` | 已支援 |
-| Windows x86，32 位元 | `i686-pc-windows-msvc` | 已支援 |
-| Linux ARMv7，硬體浮點 | `armv7-unknown-linux-gnueabihf` | 已支援 |
-| Linux ARMv7，硬體浮點，靜態 | `armv7-unknown-linux-musleabihf` | 已支援 |
-| WebAssembly，瀏覽器 | `wasm32-unknown-unknown` | 已支援 |
-| WebAssembly，WASI preview 2 | `wasm32-wasip2` | 已支援 |
-| WebAssembly，支援執行緒的 WASI preview 1 | `wasm32-wasip1-threads` | 已支援 |
-| Android arm64 裝置，API 29+ | `aarch64-linux-android` | 已支援 |
-| Android x86-64（模擬器），API 29+ | `x86_64-linux-android` | 已支援 |
-| iPhone 與 iPad，iOS 13.4+ | `aarch64-apple-ios` | 已支援 |
-| iOS 模擬器，Apple 晶片 | `aarch64-apple-ios-sim` | 已支援 |
-| Linux RISC-V 64 | `riscv64gc-unknown-linux-gnu` | 已支援 |
-| Linux IBM Power，小端序 | `powerpc64le-unknown-linux-gnu` | 已支援（qemu） |
-| Linux IBM Z | `s390x-unknown-linux-gnu` | 已支援（qemu） |
-| 嵌入式 RISC-V 32，無作業系統 | `riscv32imac-unknown-none-elf` | 進行中 |
+| 建置目標                                 | triple                           | 層級           |
+| ---------------------------------------- | -------------------------------- | -------------- |
+| 上述 8 個主機                            |                                  | 已支援         |
+| macOS，Intel，10.12+                     | `x86_64-apple-darwin`            | 已支援         |
+| Linux x86，32 位元                       | `i686-unknown-linux-gnu`         | 已支援         |
+| Windows x86，32 位元                     | `i686-pc-windows-msvc`           | 已支援         |
+| Linux ARMv7，硬體浮點                    | `armv7-unknown-linux-gnueabihf`  | 已支援         |
+| Linux ARMv7，硬體浮點，靜態              | `armv7-unknown-linux-musleabihf` | 已支援         |
+| WebAssembly，瀏覽器                      | `wasm32-unknown-unknown`         | 已支援         |
+| WebAssembly，WASI preview 2              | `wasm32-wasip2`                  | 已支援         |
+| WebAssembly，支援執行緒的 WASI preview 1 | `wasm32-wasip1-threads`          | 已支援         |
+| Android arm64 裝置，API 29+              | `aarch64-linux-android`          | 已支援         |
+| Android x86-64（模擬器），API 29+        | `x86_64-linux-android`           | 已支援         |
+| iPhone 與 iPad，iOS 13.4+                | `aarch64-apple-ios`              | 已支援         |
+| iOS 模擬器，Apple 晶片                   | `aarch64-apple-ios-sim`          | 已支援         |
+| Linux RISC-V 64                          | `riscv64gc-unknown-linux-gnu`    | 已支援         |
+| Linux IBM Power，小端序                  | `powerpc64le-unknown-linux-gnu`  | 已支援（qemu） |
+| Linux IBM Z                              | `s390x-unknown-linux-gnu`        | 已支援（qemu） |
+| 嵌入式 RISC-V 32，無作業系統             | `riscv32imac-unknown-none-elf`   | 進行中         |
 
 「已支援（qemu）」的目標可直接用於 `--target`，每個壓縮檔都附帶它們的執行環境；為它們建置時會提示只在 qemu 下測試過。進行中的目標只在模擬環境中執行過；`--target` 會拒絕它。[路線圖](roadmap.html)將它排在 0.2 系列。
 

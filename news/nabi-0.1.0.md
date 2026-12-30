@@ -32,16 +32,16 @@ nabi run
 
 The toolchain runs on 8 hosts, one release archive each:
 
-| Host | Triple |
-|------|--------|
-| macOS, Apple silicon | `aarch64-apple-darwin` |
-| Windows 11, x64 | `x86_64-pc-windows-msvc` |
-| Windows 11, arm64 | `aarch64-pc-windows-msvc` |
-| Linux x64, glibc 2.34+ | `x86_64-unknown-linux-gnu` |
-| Linux arm64, glibc 2.34+ | `aarch64-unknown-linux-gnu` |
-| Linux x64, static (musl) | `x86_64-unknown-linux-musl` |
+| Host                       | Triple                       |
+| -------------------------- | ---------------------------- |
+| macOS, Apple silicon       | `aarch64-apple-darwin`       |
+| Windows 11, x64            | `x86_64-pc-windows-msvc`     |
+| Windows 11, arm64          | `aarch64-pc-windows-msvc`    |
+| Linux x64, glibc 2.34+     | `x86_64-unknown-linux-gnu`   |
+| Linux arm64, glibc 2.34+   | `aarch64-unknown-linux-gnu`  |
+| Linux x64, static (musl)   | `x86_64-unknown-linux-musl`  |
 | Linux arm64, static (musl) | `aarch64-unknown-linux-musl` |
-| FreeBSD 14+, x64 | `x86_64-unknown-freebsd` |
+| FreeBSD 14+, x64           | `x86_64-unknown-freebsd`     |
 
 It builds for 17 supported targets: the 8 hosts, plus `i686-unknown-linux-gnu`, `i686-pc-windows-msvc`, `armv7-unknown-linux-gnueabihf`, `armv7-unknown-linux-musleabihf`, `wasm32-unknown-unknown` (browser), `wasm32-wasip2`, `wasm32-wasip1-threads`, `x86_64-linux-android` (tested on the emulator) and `aarch64-apple-ios-sim` (the iOS simulator). A target is supported once its tests pass in a real environment for it. Every archive carries the runtime of every supported target, so `nabi build --target <triple>` cross-compiles from any host; Apple targets build only on macOS, Android ones need the NDK.
 

@@ -28,14 +28,14 @@
 
 SVG 用于印刷和网页，需要图片的地方用 PNG。
 
-| 文件 | SVG | PNG |
-|------|-----|-----|
-| 标志 | [nabi-mark.svg](../brand/nabi-mark.svg) | [512 x 512](../brand/nabi-mark-512.png) |
-| 应用图标，浅色 | | [512 x 512](../brand/nabi-icon-512-light.png) |
-| 应用图标，深色 | | [512 x 512](../brand/nabi-icon-512-dark.png) |
+| 文件                       | SVG                                                             | PNG                                              |
+| -------------------------- | --------------------------------------------------------------- | ------------------------------------------------ |
+| 标志                       | [nabi-mark.svg](../brand/nabi-mark.svg)                         | [512 x 512](../brand/nabi-mark-512.png)          |
+| 应用图标，浅色             |                                                                 | [512 x 512](../brand/nabi-icon-512-light.png)    |
+| 应用图标，深色             |                                                                 | [512 x 512](../brand/nabi-icon-512-dark.png)     |
 | 横版文字标志，用于浅色背景 | [nabi-horizontal-light.svg](../brand/nabi-horizontal-light.svg) | [1138 x 512](../brand/nabi-horizontal-light.png) |
-| 横版文字标志，用于深色背景 | [nabi-horizontal-dark.svg](../brand/nabi-horizontal-dark.svg) | [1138 x 512](../brand/nabi-horizontal-dark.png) |
-| 竖版文字标志，用于浅色背景 | [nabi-vertical-light.svg](../brand/nabi-vertical-light.svg) | [576 x 1024](../brand/nabi-vertical-light.png) |
-| 竖版文字标志，用于深色背景 | [nabi-vertical-dark.svg](../brand/nabi-vertical-dark.svg) | [576 x 1024](../brand/nabi-vertical-dark.png) |
+| 横版文字标志，用于深色背景 | [nabi-horizontal-dark.svg](../brand/nabi-horizontal-dark.svg)   | [1138 x 512](../brand/nabi-horizontal-dark.png)  |
+| 竖版文字标志，用于浅色背景 | [nabi-vertical-light.svg](../brand/nabi-vertical-light.svg)     | [576 x 1024](../brand/nabi-vertical-light.png)   |
+| 竖版文字标志，用于深色背景 | [nabi-vertical-dark.svg](../brand/nabi-vertical-dark.svg)       | [576 x 1024](../brand/nabi-vertical-dark.png)    |
 
 所有标志的源文件以及各平台的图标，都在工具链仓库的 [assets/](https://github.com/nabi-lang/nabi/tree/main/assets) 中。
