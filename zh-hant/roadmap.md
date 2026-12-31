@@ -32,6 +32,7 @@
 ## 已發布
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.19</span><time datetime="2026-12-31">2026-12-31</time><p>檔案、socket 等帶有 <code>drop</code> 的值，從容器中取出、交給任務或沒有命名時不再洩漏；TLS 可以連線 PostgreSQL 17 及更早版本；非同步程式碼更快；<code>nabi compat</code> 能列出套件的新版本會破壞什麼。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.19">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.18</span><time datetime="2026-12-30">2026-12-30</time><p>長連線上的伺服器不再越來越慢、越占越多記憶體，Windows 上非同步 socket 卡住的問題已修正，<code>int</code> 可用於 <code>match</code>、<code>for</code> 與常數。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.18">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.17</span><time datetime="2026-12-29">2026-12-29</time><p><code>nabi run --heap-profile</code> 顯示程式的記憶體用在哪裡，測試可以帶參數，新增 128 位元整數，大型堆積上的垃圾回收暫停也短了很多。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.17">發行說明</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.16</span><time datetime="2026-12-27">2026-12-27</time><p>修正了最佳化建置中迴圈可能多執行一次的錯誤；排序、字典計數、文字操作與 <code>nabi check</code> 快了數倍。 <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.16">發行說明</a></p></div>
