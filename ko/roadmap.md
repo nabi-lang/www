@@ -32,6 +32,7 @@
 ## 출시됨
 
 <div class="rm-log">
+<div class="rm-entry"><span class="rm-ver">0.2.21</span><time datetime="2027-01-02">2027-01-02</time><p>에뮬레이터처럼 반복문 안에서 정수를 보고 할 일을 고르는 프로그램이 0.2.20보다 약 2.5배 빠르고, 리스트를 도는 반복문과 정수 정렬도 빨라졌습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.21">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.20</span><time datetime="2027-01-01">2027-01-01</time><p>패턴과 구조체 필드에서 비트를 바로 다루고, <code>ref</code>로 넘긴 큰 값은 그 자리에서 바뀝니다. 튜플은 길이 제한 없이 다룰 수 있고, 연관 타입에 매개변수를 쓸 수 있으며, 범위가 빈틈없는 정수 <code>match</code>에는 <code>_</code>가 필요 없습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.20">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.19</span><time datetime="2026-12-31">2026-12-31</time><p>파일이나 소켓처럼 <code>drop</code>이 있는 값을 컨테이너에서 꺼내거나 태스크에 넘기거나 이름 없이 만들었을 때 새던 문제를 고쳤고, TLS로 PostgreSQL 17 이하에 연결할 수 있으며, 비동기 코드가 빨라졌고, <code>nabi compat</code>으로 패키지의 새 버전이 무엇을 깨뜨리는지 볼 수 있습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.19">릴리스 노트</a></p></div>
 <div class="rm-entry"><span class="rm-ver">0.2.18</span><time datetime="2026-12-30">2026-12-30</time><p>연결을 오래 유지하는 서버가 점점 느려지고 메모리를 채우던 문제와 Windows에서 비동기 소켓이 멈추던 문제를 고쳤고, <code>int</code>를 <code>match</code>, <code>for</code>, 상수에서 쓸 수 있습니다. <a href="https://github.com/nabi-lang/nabi/releases/tag/v0.2.18">릴리스 노트</a></p></div>
